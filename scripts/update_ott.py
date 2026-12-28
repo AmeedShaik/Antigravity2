@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Fetch latest weekly OTT releases across multiple languages from Google News RSS."""
+"""Fetch latest weekly OTT releases across multiple languages and enrich with TMDB posters."""
 
 import json
 import os
@@ -19,7 +19,31 @@ LANGUAGES = {
     "Korean": "new Korean drama movie OTT releases this week Netflix Prime Video",
 }
 
+TMDB_API_KEY = os.environ.get("TMDB_API_KEY", "").strip()
 DATA_PATH = os.path.join(os.path.dirname(__file__), "..", "data", "ott_releases.json")
+
+
+def tmdb_search(query):
+    if not TMDB_API_KEY:
+        return {}
+    url = (
+        "https://api.themoviedb.org/3/search/multi?"
+        f"api_key={urllib.parse.quote_plus(TMDB_API_KEY)}&query={urllib.parse.quote_plus(query)}"
+    )
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+        with urllib.request.urlopen(req, timeout=10) as resp:
+            data = json.loads(resp.read().decode("utf-8"))
+        for res in data.get("results", []):
+            if res.get("media_type") in ("movie", "tv") and res.get("poster_path"):
+                return {
+                    "thumb": f"https://image.tmdb.org/t/p/w500{res['poster_path']}",
+                    "rating": round(float(res.get("vote_average") or 7.5), 1),
+                    "overview": res.get("overview") or "",
+                }
+    except Exception:
+        pass
+    return {}
 
 
 def fetch_rss_items(query, language, limit=6):
@@ -35,11 +59,15 @@ def fetch_rss_items(query, language, limit=6):
         pub_date = (item.findtext("pubDate") or "").strip()
         link = (item.findtext("link") or "").strip()
         clean_title = re.sub(r"\s+-\s+[^-]+$", "", title)
+        meta = tmdb_search(clean_title)
         items.append({
             "title": clean_title,
             "language": language,
             "published": pub_date,
             "link": link,
+            "thumb": meta.get("thumb", ""),
+            "rating": meta.get("rating", ""),
+            "overview": meta.get("overview", ""),
         })
     return items
 
@@ -56,11 +84,12 @@ def main():
     payload = {
         "updated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "languages": list(LANGUAGES.keys()),
+        "tmdb_enabled": bool(TMDB_API_KEY),
         "headlines": all_headlines,
     }
     with open(DATA_PATH, "w", encoding="utf-8") as f:
         json.dump(payload, f, indent=2, ensure_ascii=False)
-    print(f"Updated {DATA_PATH} with {len(all_headlines)} headlines across {len(LANGUAGES)} languages.")
+    print(f"Updated {DATA_PATH} with {len(all_headlines)} headlines (TMDB={bool(TMDB_API_KEY)}).")
 
 
 if __name__ == "__main__":

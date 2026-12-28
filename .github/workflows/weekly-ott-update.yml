@@ -22,6 +22,8 @@ jobs:
           python-version: '3.12'
 
       - name: Update OTT releases
+        env:
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
         run: python3 scripts/update_ott.py
 
       - name: Commit and push if changed
