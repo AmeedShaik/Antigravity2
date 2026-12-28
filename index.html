@@ -778,7 +778,7 @@
     }
 
     function render() {
-      const all = [...customTitles, ...defaultTitles];
+      const all = [...customTitles, ...remoteTitles, ...defaultTitles];
       const q = document.getElementById("searchInput").value.trim().toLowerCase();
       const typeF = document.getElementById("typeFilter").value;
       const platF = document.getElementById("platformFilter").value;
@@ -880,7 +880,36 @@
       render();
     }
 
+    let remoteTitles = [];
+
+    async function loadRemoteReleases() {
+      try {
+        const res = await fetch("data/ott_releases.json?t=" + Date.now());
+        if (!res.ok) return;
+        const data = await res.json();
+        if (Array.isArray(data.headlines)) {
+          remoteTitles = data.headlines.map((h, idx) => ({
+            id: "remote-" + idx,
+            title: h.title,
+            type: h.title.toLowerCase().includes("season") || h.title.toLowerCase().includes("series") ? "Web Series" : "Movie",
+            platform: h.title.includes("Netflix") ? "Netflix" : h.title.includes("Prime") ? "Prime Video" : h.title.includes("Hotstar") ? "JioHotstar" : h.title.includes("SonyLIV") ? "SonyLIV" : h.title.includes("ZEE5") ? "ZEE5" : "Other",
+            week: "this-week",
+            date: h.published ? h.published.slice(0, 16) : "This Week",
+            rating: h.rating || "7.5",
+            genre: h.language || "All",
+            thumb: h.thumb || "",
+            url: h.link || "",
+            desc: h.overview || "Latest OTT release headline."
+          }));
+          render();
+        }
+      } catch (e) {
+        // Fallback to defaultTitles when opened via file://
+      }
+    }
+
     render();
+    loadRemoteReleases();
   </script>
 </body>
 </html>
