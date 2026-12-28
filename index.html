@@ -570,6 +570,7 @@
     <div class="nav-logo">సినిమా<span>లోకం</span></div>
     <div class="tabs">
       <button class="tab-btn active" data-tab="movies">🎬 Movies</button>
+      <button class="tab-btn" data-tab="latest">🆕 Latest</button>
       <button class="tab-btn" data-tab="series">📺 Web Series</button>
       <button class="tab-btn" data-tab="trending">🔥 Trending</button>
       <button class="tab-btn" data-tab="upcoming">📅 Upcoming</button>
@@ -716,7 +717,7 @@ let searchTimer = null;
 let isSearching = false;
 let currentRating = 0;
 let currentLang = 'te';
-let currentYear = 0;
+let currentYear = new Date().getFullYear();
 let currentOTT = 0; // TMDB provider ID
 let userCity = ''; let userLat = 0; let userLng = 0; let locationGranted = false;
 
@@ -886,7 +887,7 @@ function renderYearChips() {
   for (let y = curYear; y >= 1980; y--) years.push({ label: String(y), val: y });
   years.forEach(y => {
     const btn = document.createElement('button');
-    btn.className = 'ychip' + (y.val === 0 ? ' active' : '');
+    btn.className = 'ychip' + (y.val === curYear ? ' active' : '');
     btn.textContent = y.label;
     btn.addEventListener('click', () => {
       document.querySelectorAll('.ychip').forEach(c => c.classList.remove('active'));
@@ -1006,6 +1007,7 @@ function updateSectionTitle() {
   const langLabel = (!currentLang || currentLang === '') ? 'All' : (langObj ? langObj.label : currentLang.toUpperCase());
   const map = {
     movies:   `${langLabel} Movies`,
+    latest:   `${langLabel} Latest (Last 2 Weeks)`,
     series:   `${langLabel} Web Series`,
     trending: `${langLabel} Trending`,
     upcoming: `${langLabel} Upcoming Movies`,
@@ -1022,7 +1024,21 @@ async function loadContent(pg = 1) {
   else showLoadingMore(true);
 
   let endpoint, params;
-  if (currentTab === 'movies') {
+  if (currentTab === 'latest') {
+    endpoint = '/discover/movie';
+    const today = new Date();
+    const twoWeeksAgo = new Date(today.getTime() - 14 * 24 * 60 * 60 * 1000);
+    const fmt = d => d.toISOString().slice(0, 10);
+    params = {
+      sort_by: 'primary_release_date.desc',
+      'primary_release_date.gte': fmt(twoWeeksAgo),
+      'primary_release_date.lte': fmt(today),
+      page: pg
+    };
+    if (currentLang) params.with_original_language = currentLang;
+    if (currentGenre) params.with_genres = currentGenre;
+    if (currentRating) params['vote_average.gte'] = currentRating;
+  } else if (currentTab === 'movies') {
     endpoint = '/discover/movie';
     params = { sort_by: 'popularity.desc', page: pg };
     if (currentLang) params.with_original_language = currentLang;
