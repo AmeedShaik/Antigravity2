@@ -1,0 +1,735 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OTT Weekly Watchlist — Latest Movies & Web Series</title>
+  <style>
+    :root {
+      --bg: #0b0d13;
+      --surface: #141824;
+      --surface-hover: #1b2131;
+      --border: #252c3f;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #6366f1;
+      --accent-glow: rgba(99, 102, 241, 0.25);
+      --green: #10b981;
+      --amber: #f59e0b;
+      --netflix: #e50914;
+      --prime: #00a8e1;
+      --hotstar: #0f766e;
+      --sonyliv: #7c3aed;
+      --zee5: #db2777;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: radial-gradient(circle at top right, #171c2e 0%, var(--bg) 55%);
+      color: var(--text);
+      min-height: 100vh;
+      line-height: 1.5;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 28px 20px 60px;
+    }
+
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+
+    .brand h1 {
+      font-size: 1.75rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      background: linear-gradient(135deg, #fff 30%, #a5b4fc 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .brand p {
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin-top: 2px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 16px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 0.875rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .btn:hover { background: var(--surface-hover); border-color: #3b4664; }
+    .btn-primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      box-shadow: 0 4px 16px var(--accent-glow);
+    }
+    .btn-primary:hover { background: #4f46e5; border-color: #4f46e5; }
+
+    .stats-bar {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+
+    .stat-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 16px;
+    }
+
+    .stat-label { font-size: 0.75rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.05em; }
+    .stat-value { font-size: 1.5rem; font-weight: 700; margin-top: 4px; }
+
+    .controls {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px;
+      margin-bottom: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .week-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .tab {
+      padding: 8px 14px;
+      border-radius: 8px;
+      border: 1px solid transparent;
+      background: transparent;
+      color: var(--muted);
+      font-size: 0.875rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+
+    .tab:hover { color: var(--text); background: rgba(255,255,255,0.04); }
+    .tab.active {
+      background: rgba(99, 102, 241, 0.15);
+      color: #a5b4fc;
+      border-color: rgba(99, 102, 241, 0.35);
+    }
+
+    .filter-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .search-box {
+      flex: 1 1 240px;
+      position: relative;
+    }
+
+    .search-box input {
+      width: 100%;
+      padding: 10px 14px;
+      border-radius: 9px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      font-size: 0.875rem;
+      outline: none;
+    }
+
+    .search-box input:focus { border-color: var(--accent); }
+
+    select {
+      padding: 10px 12px;
+      border-radius: 9px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      font-size: 0.875rem;
+      outline: none;
+      cursor: pointer;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 16px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+      transition: transform 0.15s ease, border-color 0.15s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-2px);
+      border-color: #3b4664;
+    }
+
+    .card.watched { opacity: 0.65; }
+
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+    }
+
+    .badges { display: flex; flex-wrap: wrap; gap: 6px; }
+
+    .badge {
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 6px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .plat-Netflix { background: rgba(229, 9, 20, 0.18); color: #ff6b6b; border: 1px solid rgba(229, 9, 20, 0.35); }
+    .plat-Prime { background: rgba(0, 168, 225, 0.18); color: #38bdf8; border: 1px solid rgba(0, 168, 225, 0.35); }
+    .plat-JioHotstar { background: rgba(15, 118, 110, 0.25); color: #2dd4bf; border: 1px solid rgba(45, 212, 191, 0.35); }
+    .plat-SonyLIV { background: rgba(124, 58, 237, 0.2); color: #c4b5fd; border: 1px solid rgba(124, 58, 237, 0.35); }
+    .plat-ZEE5 { background: rgba(219, 39, 119, 0.2); color: #f472b6; border: 1px solid rgba(219, 39, 119, 0.35); }
+    .plat-Other { background: rgba(148, 163, 184, 0.18); color: #cbd5e1; border: 1px solid rgba(148, 163, 184, 0.35); }
+
+    .type-badge {
+      background: rgba(255,255,255,0.06);
+      color: var(--muted);
+      border: 1px solid var(--border);
+    }
+
+    .date-tag {
+      font-size: 0.78rem;
+      color: var(--muted);
+      white-space: nowrap;
+    }
+
+    .card h3 {
+      font-size: 1.1rem;
+      font-weight: 700;
+      margin-top: 8px;
+      color: #fff;
+    }
+
+    .meta {
+      font-size: 0.8rem;
+      color: #a5b4fc;
+      margin-top: 4px;
+    }
+
+    .desc {
+      font-size: 0.86rem;
+      color: var(--muted);
+      margin-top: 8px;
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .card-actions {
+      display: flex;
+      gap: 8px;
+      padding-top: 10px;
+      border-top: 1px solid var(--border);
+    }
+
+    .action-btn {
+      flex: 1;
+      padding: 8px 10px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--muted);
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+
+    .action-btn:hover { color: var(--text); border-color: #475569; }
+    .action-btn.saved { background: rgba(245, 158, 11, 0.15); color: var(--amber); border-color: rgba(245, 158, 11, 0.4); }
+    .action-btn.done { background: rgba(16, 185, 129, 0.15); color: var(--green); border-color: rgba(16, 185, 129, 0.4); }
+
+    .empty {
+      grid-column: 1 / -1;
+      text-align: center;
+      padding: 48px 20px;
+      color: var(--muted);
+      background: var(--surface);
+      border: 1px dashed var(--border);
+      border-radius: 14px;
+    }
+
+    /* Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.7);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      z-index: 50;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      width: 100%;
+      max-width: 460px;
+      padding: 22px;
+    }
+    .modal h2 { font-size: 1.2rem; margin-bottom: 14px; }
+    .form-group { margin-bottom: 12px; }
+    .form-group label { display: block; font-size: 0.8rem; color: var(--muted); margin-bottom: 5px; }
+    .form-group input, .form-group select, .form-group textarea {
+      width: 100%;
+      padding: 9px 12px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      font-size: 0.875rem;
+    }
+    .modal-actions { display: flex; justify-content: flex-end; gap: 10px; margin-top: 16px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <h1>OTT Weekly Watchlist</h1>
+        <p>Track the latest movies &amp; web series across streaming platforms</p>
+      </div>
+      <button class="btn btn-primary" onclick="openModal()">+ Add Title</button>
+    </header>
+
+    <div class="stats-bar">
+      <div class="stat-card">
+        <div class="stat-label">Showing Titles</div>
+        <div class="stat-value" id="stat-total">0</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">In Watchlist</div>
+        <div class="stat-value" id="stat-watchlist" style="color: var(--amber);">0</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Watched</div>
+        <div class="stat-value" id="stat-watched" style="color: var(--green);">0</div>
+      </div>
+    </div>
+
+    <div class="controls">
+      <div class="week-tabs">
+        <button class="tab active" data-week="this-week" onclick="setWeek('this-week', this)">This Week (Dec 28 – Jan 3)</button>
+        <button class="tab" data-week="last-week" onclick="setWeek('last-week', this)">Last Week (Dec 21 – Dec 27)</button>
+        <button class="tab" data-week="watchlist" onclick="setWeek('watchlist', this)">My Watchlist ★</button>
+        <button class="tab" data-week="all" onclick="setWeek('all', this)">All Releases</button>
+      </div>
+
+      <div class="filter-row">
+        <div class="search-box">
+          <input type="text" id="searchInput" placeholder="Search title, genre, or cast..." oninput="render()" />
+        </div>
+        <select id="typeFilter" onchange="render()">
+          <option value="All">All Types</option>
+          <option value="Movie">Movies</option>
+          <option value="Web Series">Web Series</option>
+        </select>
+        <select id="platformFilter" onchange="render()">
+          <option value="All">All Platforms</option>
+          <option value="Netflix">Netflix</option>
+          <option value="Prime Video">Prime Video</option>
+          <option value="JioHotstar">JioHotstar</option>
+          <option value="SonyLIV">SonyLIV</option>
+          <option value="ZEE5">ZEE5</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="grid" id="grid"></div>
+  </div>
+
+  <!-- Add Title Modal -->
+  <div class="modal-backdrop" id="modalBackdrop">
+    <div class="modal">
+      <h2>Add Custom OTT Title</h2>
+      <form id="addForm" onsubmit="addCustomTitle(event)">
+        <div class="form-group">
+          <label>Title *</label>
+          <input type="text" id="newTitle" required placeholder="e.g. Severance Season 3" />
+        </div>
+        <div class="form-group">
+          <label>Type</label>
+          <select id="newType">
+            <option value="Movie">Movie</option>
+            <option value="Web Series">Web Series</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Platform</label>
+          <select id="newPlatform">
+            <option value="Netflix">Netflix</option>
+            <option value="Prime Video">Prime Video</option>
+            <option value="JioHotstar">JioHotstar</option>
+            <option value="SonyLIV">SonyLIV</option>
+            <option value="ZEE5">ZEE5</option>
+            <option value="Other">Other</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Genre &amp; Language</label>
+          <input type="text" id="newGenre" placeholder="e.g. Sci-Fi Thriller • English" />
+        </div>
+        <div class="form-group">
+          <label>Release Date</label>
+          <input type="text" id="newDate" placeholder="e.g. Jan 2, 2027" />
+        </div>
+        <div class="form-group">
+          <label>Synopsis</label>
+          <textarea id="newDesc" rows="2" placeholder="Brief note on why to watch..."></textarea>
+        </div>
+        <div class="modal-actions">
+          <button type="button" class="btn" onclick="closeModal()">Cancel</button>
+          <button type="submit" class="btn btn-primary">Add to List</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    const defaultTitles = [
+      // This Week: Dec 28, 2026 – Jan 3, 2027
+      {
+        id: "dolphins-2026",
+        title: "Dolphins: My Close Encounters",
+        type: "Movie",
+        platform: "Netflix",
+        week: "this-week",
+        date: "Dec 28, 2026",
+        genre: "Documentary • English",
+        desc: "Swiss marine biologist Angela Ziltener shares 15+ years of underwater footage studying wild dolphins in Egypt's Red Sea."
+      },
+      {
+        id: "idaho-2026",
+        title: "One Night in Idaho: Catching a Killer",
+        type: "Web Series",
+        platform: "Prime Video",
+        week: "this-week",
+        date: "Dec 28, 2026",
+        genre: "True Crime Docuseries • English",
+        desc: "Three-episode true-crime docuseries directed by Matthew Galkin examining the investigation and aftermath."
+      },
+      {
+        id: "making-magic-2026",
+        title: "Making Magic: Behind the Scenes of Harry Potter",
+        type: "Web Series",
+        platform: "JioHotstar",
+        week: "this-week",
+        date: "Dec 29, 2026",
+        genre: "Documentary • English",
+        desc: "8-episode behind-the-scenes look at the making of the new Harry Potter television adaptation."
+      },
+      {
+        id: "thth-germany-s3",
+        title: "Too Hot To Handle: Germany (Season 3)",
+        type: "Web Series",
+        platform: "Netflix",
+        week: "this-week",
+        date: "Dec 30, 2026",
+        genre: "Reality • German",
+        desc: "A new group of singles arrives at a tropical retreat where every flirtation shrinks the shared prize fund."
+      },
+      {
+        id: "mayan-ch1",
+        title: "Mayan: Chapter 1 – Beyond the Shadows",
+        type: "Movie",
+        platform: "JioHotstar",
+        week: "this-week",
+        date: "Jan 1, 2027",
+        genre: "Supernatural Horror Thriller • Malayalam",
+        desc: "Starring Jayasurya and Nyla Usha, a supernatural mystery thriller exploring dark secrets beyond the shadows."
+      },
+      {
+        id: "old-dog-s2",
+        title: "Old Dog, New Tricks (Season 2)",
+        type: "Web Series",
+        platform: "Netflix",
+        week: "this-week",
+        date: "Jan 1, 2027",
+        genre: "Comedy Drama • English",
+        desc: "The returning comedy series brings fresh mishaps and generational clashes into the New Year."
+      },
+      {
+        id: "the-twin-2027",
+        title: "The Twin",
+        type: "Movie",
+        platform: "Prime Video",
+        week: "this-week",
+        date: "Jan 1, 2027",
+        genre: "Psychological Thriller • English",
+        desc: "A gripping New Year's Day thriller premiering on Prime Video."
+      },
+
+      // Last Week: Dec 21 – Dec 27, 2026
+      {
+        id: "cliff-booth-2026",
+        title: "The Further Mis-Adventures of Cliff Booth",
+        type: "Movie",
+        platform: "Netflix",
+        week: "last-week",
+        date: "Dec 23, 2026",
+        genre: "Action, Crime Thriller • English",
+        desc: "Brad Pitt returns as Cliff Booth in this film directed by David Fincher and written by Quentin Tarantino."
+      },
+      {
+        id: "adhure-hum-2026",
+        title: "Adhure Hum Adhure Tum",
+        type: "Movie",
+        platform: "Netflix",
+        week: "last-week",
+        date: "Dec 24, 2026",
+        genre: "Romantic Comedy • Hindi",
+        desc: "Imran Khan and Bhumi Pednekar star in Danish Aslam's rom-com about a former cricket star trying to rebuild his life."
+      },
+      {
+        id: "emily-s6",
+        title: "Emily in Paris (Season 6)",
+        type: "Web Series",
+        platform: "Netflix",
+        week: "last-week",
+        date: "Dec 24, 2026",
+        genre: "Romantic Comedy • English",
+        desc: "The sixth and final season travels from Paris to Greece and Monaco as Emily's storylines reach their conclusion."
+      },
+      {
+        id: "hp-series-2026",
+        title: "Harry Potter and the Philosopher's Stone",
+        type: "Web Series",
+        platform: "JioHotstar",
+        week: "last-week",
+        date: "Dec 25, 2026",
+        genre: "Fantasy, Adventure • English",
+        desc: "HBO's 8-episode television adaptation starring Dominic McLaughlin, Arabella Stanton, and Alastair Stout."
+      },
+      {
+        id: "haiwaan-2026",
+        title: "Haiwaan",
+        type: "Movie",
+        platform: "SonyLIV",
+        week: "last-week",
+        date: "Dec 25, 2026",
+        genre: "Action Thriller • Hindi",
+        desc: "Akshay Kumar and Saif Ali Khan reunite in this Hindi thriller remake of the Malayalam hit Oppam."
+      },
+      {
+        id: "aakasamlo-2026",
+        title: "Aakasamlo Oka Tara",
+        type: "Movie",
+        platform: "Netflix",
+        week: "last-week",
+        date: "Dec 25, 2026",
+        genre: "Romantic Drama • Telugu",
+        desc: "Directed by Pavan Sadineni, starring Dulquer Salmaan and Satvika Veeravalli."
+      },
+      {
+        id: "vrushakarma-2026",
+        title: "Vrushakarma",
+        type: "Movie",
+        platform: "ZEE5",
+        week: "last-week",
+        date: "Dec 25, 2026",
+        genre: "Mythological Thriller • Telugu",
+        desc: "Naga Chaitanya stars in this supernatural fantasy adventure."
+      },
+      {
+        id: "mission-cross-2",
+        title: "Mission: Cross 2",
+        type: "Movie",
+        platform: "Netflix",
+        week: "last-week",
+        date: "Dec 25, 2026",
+        genre: "Action Comedy • Korean",
+        desc: "Hwang Jung-min and Yum Jung-ah return as a married couple racing to recover a stolen national treasure."
+      },
+      {
+        id: "are-murders-s2",
+        title: "The Åre Murders (Season 2)",
+        type: "Web Series",
+        platform: "Netflix",
+        week: "last-week",
+        date: "Dec 27, 2026",
+        genre: "Crime Thriller • Swedish",
+        desc: "Detectives Hanna Ahlander and Daniel Lindskog investigate two new deaths in snowbound Åre."
+      }
+    ];
+
+    let currentWeek = "this-week";
+    let customTitles = JSON.parse(localStorage.getItem("ott_custom_titles") || "[]");
+    let watchlist = new Set(JSON.parse(localStorage.getItem("ott_watchlist") || "[]"));
+    let watched = new Set(JSON.parse(localStorage.getItem("ott_watched") || "[]"));
+
+    function saveState() {
+      localStorage.setItem("ott_custom_titles", JSON.stringify(customTitles));
+      localStorage.setItem("ott_watchlist", JSON.stringify([...watchlist]));
+      localStorage.setItem("ott_watched", JSON.stringify([...watched]));
+    }
+
+    function setWeek(week, btn) {
+      currentWeek = week;
+      document.querySelectorAll(".tab").forEach(t => t.classList.remove("active"));
+      btn.classList.add("active");
+      render();
+    }
+
+    function toggleWatchlist(id) {
+      if (watchlist.has(id)) watchlist.delete(id);
+      else watchlist.add(id);
+      saveState();
+      render();
+    }
+
+    function toggleWatched(id) {
+      if (watched.has(id)) watched.delete(id);
+      else watched.add(id);
+      saveState();
+      render();
+    }
+
+    function getPlatformClass(platform) {
+      if (platform === "Netflix") return "plat-Netflix";
+      if (platform === "Prime Video") return "plat-Prime";
+      if (platform === "JioHotstar") return "plat-JioHotstar";
+      if (platform === "SonyLIV") return "plat-SonyLIV";
+      if (platform === "ZEE5") return "plat-ZEE5";
+      return "plat-Other";
+    }
+
+    function render() {
+      const all = [...customTitles, ...defaultTitles];
+      const q = document.getElementById("searchInput").value.trim().toLowerCase();
+      const typeF = document.getElementById("typeFilter").value;
+      const platF = document.getElementById("platformFilter").value;
+
+      const filtered = all.filter(item => {
+        if (currentWeek === "this-week" && item.week !== "this-week") return false;
+        if (currentWeek === "last-week" && item.week !== "last-week") return false;
+        if (currentWeek === "watchlist" && !watchlist.has(item.id)) return false;
+        if (typeF !== "All" && item.type !== typeF) return false;
+        if (platF !== "All" && item.platform !== platF) return false;
+        if (q) {
+          const hay = `${item.title} ${item.genre} ${item.desc} ${item.platform}`.toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+
+      document.getElementById("stat-total").textContent = filtered.length;
+      document.getElementById("stat-watchlist").textContent = watchlist.size;
+      document.getElementById("stat-watched").textContent = watched.size;
+
+      const grid = document.getElementById("grid");
+      if (filtered.length === 0) {
+        grid.innerHTML = `<div class="empty">No titles match your current filters. Try switching tabs or clearing your search.</div>`;
+        return;
+      }
+
+      grid.innerHTML = filtered.map(item => {
+        const isSaved = watchlist.has(item.id);
+        const isDone = watched.has(item.id);
+        return `
+          <div class="card ${isDone ? "watched" : ""}">
+            <div>
+              <div class="card-top">
+                <div class="badges">
+                  <span class="badge ${getPlatformClass(item.platform)}">${item.platform}</span>
+                  <span class="badge type-badge">${item.type}</span>
+                </div>
+                <span class="date-tag">${item.date}</span>
+              </div>
+              <h3>${item.title}</h3>
+              <div class="meta">${item.genre}</div>
+              <p class="desc">${item.desc}</p>
+            </div>
+            <div class="card-actions">
+              <button class="action-btn ${isSaved ? "saved" : ""}" onclick="toggleWatchlist('${item.id}')">
+                ${isSaved ? "★ In Watchlist" : "☆ Watchlist"}
+              </button>
+              <button class="action-btn ${isDone ? "done" : ""}" onclick="toggleWatched('${item.id}')">
+                ${isDone ? "✓ Watched" : "Mark Watched"}
+              </button>
+            </div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    function openModal() {
+      document.getElementById("modalBackdrop").classList.add("open");
+    }
+
+    function closeModal() {
+      document.getElementById("modalBackdrop").classList.remove("open");
+      document.getElementById("addForm").reset();
+    }
+
+    function addCustomTitle(e) {
+      e.preventDefault();
+      const title = document.getElementById("newTitle").value.trim();
+      if (!title) return;
+      const newItem = {
+        id: "custom-" + Date.now(),
+        title,
+        type: document.getElementById("newType").value,
+        platform: document.getElementById("newPlatform").value,
+        week: "this-week",
+        date: document.getElementById("newDate").value.trim() || "This Week",
+        genre: document.getElementById("newGenre").value.trim() || "Custom Pick",
+        desc: document.getElementById("newDesc").value.trim() || "Added to your weekly OTT tracker."
+      };
+      customTitles.unshift(newItem);
+      watchlist.add(newItem.id);
+      saveState();
+      closeModal();
+      render();
+    }
+
+    render();
+  </script>
+</body>
+</html>

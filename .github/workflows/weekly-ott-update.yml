@@ -1,0 +1,37 @@
+name: Weekly OTT Watchlist Update
+
+on:
+  schedule:
+    # Runs every Monday at 06:00 UTC (11:30 AM IST)
+    - cron: '0 6 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-ott:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Update OTT releases
+        run: python3 scripts/update_ott.py
+
+      - name: Commit and push if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/ott_releases.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: weekly OTT releases update ($(date -u +'%Y-%m-%d'))"
+            git push
+          else
+            echo "No new OTT updates."
+          fi
