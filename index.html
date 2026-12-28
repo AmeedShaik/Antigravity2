@@ -565,6 +565,7 @@
       <div class="week-tabs">
         <button class="tab active" data-week="this-week" onclick="setWeek('this-week', this)">This Week (Dec 28 – Jan 3)</button>
         <button class="tab" data-week="last-week" onclick="setWeek('last-week', this)">Last Week (Dec 21 – Dec 27)</button>
+        <button class="tab" data-week="this-year" onclick="setWeek('this-year', this)">This Year (2026)</button>
         <button class="tab" data-week="watchlist" onclick="setWeek('watchlist', this)">My Watchlist ★</button>
         <button class="tab" data-week="all" onclick="setWeek('all', this)">All Releases</button>
       </div>
@@ -608,6 +609,11 @@
           <option value="Kannada">Kannada</option>
           <option value="Korean">Korean</option>
           <option value="Swedish">Swedish</option>
+        </select>
+        <select id="yearFilter" onchange="render()">
+          <option value="All">All Years</option>
+          <option value="2027">2027</option>
+          <option value="2026">2026</option>
         </select>
       </div>
     </div>
@@ -777,14 +783,17 @@
       const typeF = document.getElementById("typeFilter").value;
       const platF = document.getElementById("platformFilter").value;
       const langF = document.getElementById("languageFilter").value;
+      const yearF = document.getElementById("yearFilter").value;
 
       const filtered = all.filter(item => {
         if (currentWeek === "this-week" && item.week !== "this-week") return false;
         if (currentWeek === "last-week" && item.week !== "last-week") return false;
+        if (currentWeek === "this-year" && !item.date.includes("2026")) return false;
         if (currentWeek === "watchlist" && !watchlist.has(item.id)) return false;
         if (typeF !== "All" && item.type !== typeF) return false;
         if (platF !== "All" && item.platform !== platF) return false;
         if (langF !== "All" && !item.genre.toLowerCase().includes(langF.toLowerCase())) return false;
+        if (yearF !== "All" && !item.date.includes(yearF)) return false;
         if (q) {
           const hay = `${item.title} ${item.genre} ${item.desc} ${item.platform}`.toLowerCase();
           if (!hay.includes(q)) return false;
