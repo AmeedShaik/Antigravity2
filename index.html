@@ -379,6 +379,17 @@
           <option value="SonyLIV">SonyLIV</option>
           <option value="ZEE5">ZEE5</option>
         </select>
+        <select id="languageFilter" onchange="render()">
+          <option value="All">All Languages</option>
+          <option value="English">English</option>
+          <option value="Hindi">Hindi</option>
+          <option value="Telugu">Telugu</option>
+          <option value="Tamil">Tamil</option>
+          <option value="Malayalam">Malayalam</option>
+          <option value="Kannada">Kannada</option>
+          <option value="Korean">Korean</option>
+          <option value="Swedish">Swedish</option>
+        </select>
       </div>
     </div>
 
@@ -645,6 +656,7 @@
       const q = document.getElementById("searchInput").value.trim().toLowerCase();
       const typeF = document.getElementById("typeFilter").value;
       const platF = document.getElementById("platformFilter").value;
+      const langF = document.getElementById("languageFilter").value;
 
       const filtered = all.filter(item => {
         if (currentWeek === "this-week" && item.week !== "this-week") return false;
@@ -652,6 +664,7 @@
         if (currentWeek === "watchlist" && !watchlist.has(item.id)) return false;
         if (typeF !== "All" && item.type !== typeF) return false;
         if (platF !== "All" && item.platform !== platF) return false;
+        if (langF !== "All" && !item.genre.toLowerCase().includes(langF.toLowerCase())) return false;
         if (q) {
           const hay = `${item.title} ${item.genre} ${item.desc} ${item.platform}`.toLowerCase();
           if (!hay.includes(q)) return false;
