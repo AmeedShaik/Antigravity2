@@ -272,7 +272,7 @@
 
     /* Poster Header */
     .poster {
-      height: 115px;
+      height: 150px;
       padding: 12px 14px;
       display: flex;
       flex-direction: column;
@@ -280,6 +280,75 @@
       position: relative;
       background: linear-gradient(135deg, #27272a 0%, #18181b 100%);
       border-bottom: 1px solid var(--border);
+      overflow: hidden;
+    }
+
+    .poster-img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0.42;
+      transition: transform 0.25s ease, opacity 0.25s ease;
+    }
+
+    .card:hover .poster-img {
+      transform: scale(1.04);
+      opacity: 0.55;
+    }
+
+    .poster-overlay {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      height: 100%;
+    }
+
+    .plat-icon {
+      width: 14px;
+      height: 14px;
+      border-radius: 3px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 900;
+      font-size: 0.65rem;
+      margin-right: 4px;
+    }
+
+    .icon-Netflix { background: #e50914; color: #fff; }
+    .icon-Prime { background: #00a8e1; color: #fff; }
+    .icon-JioHotstar { background: #0f766e; color: #fff; }
+    .icon-SonyLIV { background: #7c3aed; color: #fff; }
+    .icon-ZEE5 { background: #db2777; color: #fff; }
+    .icon-Other { background: #52525b; color: #fff; }
+
+    .lang-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .lang-tab {
+      padding: 5px 11px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: #121212;
+      color: var(--muted);
+      font-size: 0.78rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+
+    .lang-tab:hover { color: #fff; border-color: #555; }
+    .lang-tab.active {
+      background: rgba(245, 197, 24, 0.16);
+      color: var(--gold);
+      border-color: var(--gold);
     }
 
     .poster.plat-Netflix { background: linear-gradient(135deg, #450a0a 0%, #18181b 100%); }
@@ -500,6 +569,18 @@
         <button class="tab" data-week="all" onclick="setWeek('all', this)">All Releases</button>
       </div>
 
+      <div class="lang-tabs" id="langTabs">
+        <button class="lang-tab active" onclick="setLang('All', this)">All Languages</button>
+        <button class="lang-tab" onclick="setLang('English', this)">English</button>
+        <button class="lang-tab" onclick="setLang('Hindi', this)">Hindi</button>
+        <button class="lang-tab" onclick="setLang('Telugu', this)">Telugu</button>
+        <button class="lang-tab" onclick="setLang('Tamil', this)">Tamil</button>
+        <button class="lang-tab" onclick="setLang('Malayalam', this)">Malayalam</button>
+        <button class="lang-tab" onclick="setLang('Kannada', this)">Kannada</button>
+        <button class="lang-tab" onclick="setLang('Korean', this)">Korean</button>
+        <button class="lang-tab" onclick="setLang('Swedish', this)">Swedish</button>
+      </div>
+
       <div class="filter-row">
         <div class="search-box">
           <input type="text" id="searchInput" placeholder="Search title, genre, or cast..." oninput="render()" />
@@ -634,6 +715,25 @@
       return `https://www.imdb.com/find/?q=${encodeURIComponent(title)}`;
     }
 
+    function setLang(lang, btn) {
+      document.querySelectorAll(".lang-tab").forEach(t => t.classList.remove("active"));
+      btn.classList.add("active");
+      document.getElementById("languageFilter").value = lang;
+      render();
+    }
+
+    function getPlatformIcon(platform) {
+      const map = {
+        "Netflix": ["icon-Netflix", "N"],
+        "Prime Video": ["icon-Prime", "P"],
+        "JioHotstar": ["icon-JioHotstar", "H"],
+        "SonyLIV": ["icon-SonyLIV", "S"],
+        "ZEE5": ["icon-ZEE5", "Z"]
+      };
+      const [cls, letter] = map[platform] || ["icon-Other", "O"];
+      return `<span class="plat-icon ${cls}">${letter}</span>`;
+    }
+
     function setWeek(week, btn) {
       currentWeek = week;
       document.querySelectorAll(".tab").forEach(t => t.classList.remove("active"));
@@ -710,11 +810,14 @@
         return `
           <div class="card ${isDone ? "watched" : ""}">
             <div class="poster ${getPlatformClass(item.platform)}">
-              <div class="poster-top">
-                <span class="plat-pill">${item.platform} • ${item.type}</span>
-                <span class="rating-pill">★ ${item.rating || "7.5"}</span>
+              ${item.thumb ? `<img class="poster-img" src="${item.thumb}" alt="${item.title}" onerror="this.style.display='none'" />` : ""}
+              <div class="poster-overlay">
+                <div class="poster-top">
+                  <span class="plat-pill">${getPlatformIcon(item.platform)}${item.platform} • ${item.type}</span>
+                  <span class="rating-pill">★ ${item.rating || "7.5"}</span>
+                </div>
+                <div class="poster-title">${item.title}</div>
               </div>
-              <div class="poster-title">${item.title}</div>
             </div>
             <div class="card-body">
               <div class="meta-line">${item.date} • ${item.genre}</div>
