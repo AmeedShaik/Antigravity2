@@ -1,1 +1,393 @@
-{"updated_at": "2026-12-28T07:45:00Z", "headlines": []}
+{
+  "updated_at": "2026-12-28T08:13:27Z",
+  "languages": [
+    "English",
+    "Hindi",
+    "Telugu",
+    "Tamil",
+    "Malayalam",
+    "Kannada",
+    "Korean"
+  ],
+  "tmdb_enabled": true,
+  "headlines": [
+    {
+      "title": "New OTT releases this weekend: 10 new movies and shows coming on Netflix, JioHotstar, Prime Video and more",
+      "language": "English",
+      "published": "Fri, 25 Dec 2026 09:21:05 GMT",
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQcHdvMWRFU2JOOFpZWTVGZmRRUVM5TGpUa1kzdTBBN2lmLTRVYWhIX3JHYmY3WHgydXVHdkNKS1dSeTNJanJ2QnRfMDhnXzJfTkVwenN2aWp5c3pLUWhJWXoxNmZYSU11VXMwMU9YS0M1OFRuODk4cEVLSzdnd3FnaE9teFhadTRMR0pFMTlCX1NOb05GdkQ3eS1VcWFfR0djdmFrMmxEbzl6Z1ZONzBxalRmcVNfcFlaaUVOZDZ2NUdHZ2FTQUllTnk1dUZrTFo0OHRTV0xRcm1rOTlDOEJuSXBPU01qUTBEcjQweE5IZklJbHR6T2VYeHZ3?oc=5",
+      "thumb": "",
+      "rating": "",
+      "overview": ""
+    },
+    {
+      "title": "Latest OTT releases (December 28-January 3): 11 new movies and TV shows on Netflix, Prime Video and JioHotstar",
+      "language": "English",
+      "published": "Mon, 28 Dec 2026 02:30:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZmtNTnJfV2R1UUpCMnNtOGlpeTRnVnlzRDZvTTZxbkoyZFhmTFFnNFYxME5HZWkyaTUxTHZsUDZXa2dMeGNtcF9udEttM3RGVHB2Y2ZmZEw0OGlvSXlQRDNTMDBIR0ROaXFXUnRrQjhQWV8wX0lramd5eXBXNEgwc1E2ZFRCQnJVaHh5Zjg0U1FVUURkbDQxYVFjZk03VjVTMDcwc0czVFFlZUI4T3VUTXRLT3NxQmtzVlotMm5B?oc=5",
+      "thumb": "",
+      "rating": "",
+      "overview": ""
+    },
+    {
+      "title": "New OTT releases this weekend: 10 new movies and shows coming on Netflix, JioHotstar, Prime Video and more",
+      "language": "English",
+      "published": "Fri, 25 Dec 2026 09:21:01 GMT",
+      "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxNOE5MOHdiN0YxQjRIM1R6Rk5ZSkxuYmJnTFpOaExka3oteVF6S0Z3bzZFWFk3Vmo5TDdPZlF5TmFMSTNHMmp0OXZhM0xPdXE1cEpfcW14SlltNEVJSmktNG1OWnNIaWMxUFdZUko3NENRb3d6Mm5MVlB0WnlwdEEyeXRHVHBMQmY0TWZPYlAwcXhkUnNmNFhlZFpPVHkxVEdrclJJYXNqem9NMmlCZGdHeGdaakRRRE1LNGRNZGlKbVoxSGJ4aXQzVDVLTG13eTVaalVlemtRdEJUR1cydFNjaEJoQ1RVRk1Db2lsOFFkd28wbU5CMWpka3VwcWtzVmNrNjZNV0RWUXp3QWNNbEVkUlV1T0hHNV9KY1JIYjB0eXV0Tk1RZTJIcUFCV2VJbkdoY0RpMExscHFIVTZDNjhB?oc=5",
+      "thumb": "",
+      "rating": "",
+      "overview": ""
+    },
+    {
+      "title": "Friday OTT Releases: Movies, web series, shows arriving on Netflix, Prime Video and more",
+      "language": "English",
+      "published": "Thu, 24 Dec 2026 09:37:42 GMT",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQWENBQ3VfLXBwUG1jRFMxVkxXRFVRUVNDdFBvS0F3a1JiT2dGcWMxNmd0ZEItMlpPUEJhNjlRa2JqRjRHWk9LNDZZSlRPT3VvWE5iN3FweURZbmNXQWR2WmpqclVyc2h3d3c0STlmM202Q3pCUDNaaDlkckx4V0dFdHE3a0t4SUNRbjhUMGl2UDhCdWc5X1N0RUNuZEFXbExhS0owNFk3ZV9FMkQ2LVlLR2lSUTlOLWk2ZXhXZG1JbHcyNnVqZ3g1X3dwV3BhZXVlZzRrdDJtOFNONWNoeHZpZi0wQdIB6AFBVV95cUxOV0FTOHF0RHd6OHhEd2xLVkpPSEJmeC12dTU0SF9makdGMlFKYjJ2bW1ZNC04aW16dlJXZWVEd0l6UXdLYU8zeWtwbEUwN2RwNWlLdGJoMDNEaUdVWUdNWVZ2S0w4eW1XREN3Z0NhamdybV9TNy1wQTlIMTNGV1RKRS1Mamt2Zi1kckR1RlZmVlR3MHRuZDczVkJRUWJjSXRxVEQwbWVSVDh6WFRVbDl3ckpwbVRHOXlPbzRsRm10N0k4U3M5OVVhd3JRcVlrdnZHRmZFYlVmSnNpZ3dqS0MzdEtkdlhaU0xh?oc=5",
+      "thumb": "",
+      "rating": "",
+      "overview": ""
+    },
+    {
+      "title": "New OTT releases to watch this weekend: 9 new movies & shows on SonyLIV, Netflix, JioHotstar & more",
+      "language": "English",
+      "published": "Fri, 11 Dec 2026 08:00:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOXzVPbC1IcEZEUjhWamJCNkp6bklEdDdqaGRhX1BfcVROR1Q3MGhyZHNwQ1I3MGRCZ1ppb1luWGlqamVmREpEV2JrbFpSSXZYYWZMdUFHQXRYb2tMaU9NWEM4Yk14OGpaSy1QRXA2NFZZNGIwNDZValZVLUtqVDNkQl93WHI4Y0kyQ2djZ0dEWVQwS2hWaU1NQm9qVVFEWUhSZkRwY05Gc2JIOHk3QVZZRGx5NDZVZUNNTGhvSExidlFjb0w3QTBKR2l4UWI?oc=5",
+      "thumb": "",
+      "rating": "",
+      "overview": ""
+    },
+    {
+      "title": "New OTT Releases This Week (November 9 to 15, 2026): Jailer 2, Daayra, Ranabaali on Netflix, Prime Video and More",
+      "language": "English",
+      "published": "Fri, 13 Nov 2026 08:00:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSDRxVVBRaVloMTFxeXlaUk9DQlZZZ2V5NTBwWXVGWlFKajRfNjlMQTRramppN2ZaTm9acFZrWU91aXh3UE9DTnU5Z09pVUlzZHNabmZEMjZJSVlRQzViemFaVERCWXJsNjhZZGVTSlVNN1VhWTBqM1VqbFVGTzUzdTkyTnhBdkJLTjBrVkpJR1kyU09TQTg1T0VUc3ZsSTNNOWZLNEtjc3VfNVllZDZ0bGN1d3Z5SDBTeFRFQjJUdl9ubm1xZ0ROaFgyUTI2Y2Vs?oc=5",
+      "thumb": "",
+      "rating": "",
+      "overview": ""
+    },
+    {
+      "title": "New OTT releases this weekend: 10 new movies and shows coming on Netflix, JioHotstar, Prime Video and more",
+      "language": "Hindi",
+      "published": "Fri, 25 Dec 2026 09:21:05 GMT",
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQcHdvMWRFU2JOOFpZWTVGZmRRUVM5TGpUa1kzdTBBN2lmLTRVYWhIX3JHYmY3WHgydXVHdkNKS1dSeTNJanJ2QnRfMDhnXzJfTkVwenN2aWp5c3pLUWhJWXoxNmZYSU11VXMwMU9YS0M1OFRuODk4cEVLSzdnd3FnaE9teFhadTRMR0pFMTlCX1NOb05GdkQ3eS1VcWFfR0djdmFrMmxEbzl6Z1ZONzBxalRmcVNfcFlaaUVOZDZ2NUdHZ2FTQUllTnk1dUZrTFo0OHRTV0xRcm1rOTlDOEJuSXBPU01qUTBEcjQweE5IZklJbHR6T2VYeHZ3?oc=5",
+      "thumb": "",
+      "rating": "",
+      "overview": ""
+    },
+    {
+      "title": "New OTT releases to watch this weekend: 9 new movies & shows on Netflix, SonyLIV & more",
+      "language": "Hindi",
+      "published": "Fri, 25 Dec 2026 07:30:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMGhsY1VHR0lpN25IWVExd0NPMlJqTGxyRmRiUW5sNkRzM0N5MFViVWF4bXNNd2h4QXBDQW9uMDROcHhtNzZKN0xZNzdzX0JSTTRZd01DeFJTcE1qR3ZMSldWa2RVSGpxMC1IcXdlUkc3V1A0em82ajZjU1BvU2ZHaHlDaXJhdmNTY0FoS205TzZ3SWQ3MWJtcUZ1OUt3V0JocmFFcWZRdVVZYTcyTHQ4ZHNSSFJZMkltYU1DQmlR?oc=5",
+      "thumb": "",
+      "rating": "",
+      "overview": ""
+    },
+    {
+      "title": "New OTT releases this weekend: 10 new movies and shows coming on Netflix, JioHotstar, Prime Video and more",
+      "language": "Hindi",
+      "published": "Fri, 25 Dec 2026 09:21:01 GMT",
+      "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxNOE5MOHdiN0YxQjRIM1R6Rk5ZSkxuYmJnTFpOaExka3oteVF6S0Z3bzZFWFk3Vmo5TDdPZlF5TmFMSTNHMmp0OXZhM0xPdXE1cEpfcW14SlltNEVJSmktNG1OWnNIaWMxUFdZUko3NENRb3d6Mm5MVlB0WnlwdEEyeXRHVHBMQmY0TWZPYlAwcXhkUnNmNFhlZFpPVHkxVEdrclJJYXNqem9NMmlCZGdHeGdaakRRRE1LNGRNZGlKbVoxSGJ4aXQzVDVLTG13eTVaalVlemtRdEJUR1cydFNjaEJoQ1RVRk1Db2lsOFFkd28wbU5CMWpka3VwcWtzVmNrNjZNV0RWUXp3QWNNbEVkUlV1T0hHNV9KY1JIYjB0eXV0Tk1RZTJIcUFCV2VJbkdoY0RpMExscHFIVTZDNjhB?oc=5",
+      "thumb": "",
+      "rating": "",
+      "overview": ""
+    },
+    {
+      "title": "Friday OTT Releases: Movies, web series, shows arriving on Netflix, Prime Video and more",
+      "language": "Hindi",
+      "published": "Thu, 24 Dec 2026 09:37:42 GMT",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQWENBQ3VfLXBwUG1jRFMxVkxXRFVRUVNDdFBvS0F3a1JiT2dGcWMxNmd0ZEItMlpPUEJhNjlRa2JqRjRHWk9LNDZZSlRPT3VvWE5iN3FweURZbmNXQWR2WmpqclVyc2h3d3c0STlmM202Q3pCUDNaaDlkckx4V0dFdHE3a0t4SUNRbjhUMGl2UDhCdWc5X1N0RUNuZEFXbExhS0owNFk3ZV9FMkQ2LVlLR2lSUTlOLWk2ZXhXZG1JbHcyNnVqZ3g1X3dwV3BhZXVlZzRrdDJtOFNONWNoeHZpZi0wQdIB6AFBVV95cUxOV0FTOHF0RHd6OHhEd2xLVkpPSEJmeC12dTU0SF9makdGMlFKYjJ2bW1ZNC04aW16dlJXZWVEd0l6UXdLYU8zeWtwbEUwN2RwNWlLdGJoMDNEaUdVWUdNWVZ2S0w4eW1XREN3Z0NhamdybV9TNy1wQTlIMTNGV1RKRS1Mamt2Zi1kckR1RlZmVlR3MHRuZDczVkJRUWJjSXRxVEQwbWVSVDh6WFRVbDl3ckpwbVRHOXlPbzRsRm10N0k4U3M5OVVhd3JRcVlrdnZHRmZFYlVmSnNpZ3dqS0MzdEtkdlhaU0xh?oc=5",
+      "thumb": "",
+      "rating": "",
+      "overview": ""
+    },
+    {
+      "title": "OTT Releases This Weekend: Emily in Paris 6, Adhure Hum Adhure Tum, Haiwaan...",
+      "language": "Hindi",
+      "published": "Thu, 24 Dec 2026 07:09:06 GMT",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFByR0ptMV8teUhoTlhvRHJWQnNDMnVCX3A2OHhXTE4zcGNBNlNQZXlIRzN0RWJCSTRBdjFRc29abHFrcTUydmVkN1AtUEtCU3NLRFVzUjItOURrSkUyNERIQU1wRkJ3Y0dweTlldVQyV3V1dw?oc=5",
+      "thumb": "",
+      "rating": "",
+      "overview": ""
+    },
+    {
+      "title": "OTT releases this week (December 11, 2026): Bad Day, Aaram and more on Netflix, Jio Hotstar, Sony LIV",
+      "language": "Hindi",
+      "published": "Fri, 11 Dec 2026 08:00:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxObjRmcEVtUkdJaW1adFQ5b09BczA0TnB5YUFxMWdkUlV2TW9NOGZVc1pQNWRReVZ1T1dQSXVQQ2JCU3lOaUh2cmxBVm5TZ1VEeDBnLUxUZGVaU0REWDZKcUM2WmV4R3dWQVF6cERLd09ubkNncTVGMlR3Q3VpQmExREtfcDhqN0VxTF9IOWpPaFhiVHBXR2dwcUR0dVN4eEJ2cmc2bkpoN2stM1Q2NktyMmpkSlFMU3U2RlVpTm03YmlPRG1CblE4cHAxNW5oRjVoQnRtek1tRXFWTmluTkkteW5yeXVyRnBWd3NmdUxLYnZ3WEQ0cVHSAfsBQVVfeXFMTnhGS0p2ZUl1dXlBZVZmU1hIR0trOXJjdFJqeDd1ZEg2QjhjMTdWNGxlVWNLQ1FYeG9pcVlXckZwQUNnNkUxUm9ESnZITVpBejU3TEM4LW9TWEsxNU93NzRvT0t2ellHYVplbW1Fel83OHZ5MXZVempidDVXZFlsRXNGb2ZfRGJ4cHB2dnVZd0FCcDFjVzluQkR1VkQ5dmliazBESjl3UkkyaHhJNDBIUEtnNmFQUU1UaE9xQVQ3MlNHX3FQVk84RFBxMmpDUlVxb3JNT045T0xjMm96alBBdXhBLUQ3TnFpT3dOTGZkekUwbGdCMWlzTERLblk?oc=5",
+      "thumb": "",
+      "rating": "",
+      "overview": ""
+    },
+    {
+      "title": "South Indian OTT Releases This Week (Dec 21-27, 2026): 12 New Movies And Shows On ZEE5, Netflix, And More",
+      "language": "Telugu",
+      "published": "Tue, 22 Dec 2026 05:09:38 GMT",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOVEpZQmdsTkRBak8xWlZJUV9oUlRQYkppNVJYSEVHYW9QWTk4dVljVDNrYjRoVVFfejBadXJfM0VKSmlpR0ZIeGZRZHJXQ3dleUFMUzdHdFJTM2s5VGRoUUMtUHQtZXhhTnE3U2p5bWVyVjM5RWFUMTl2OHdqdHVFYmcxRmJ3bkxfRmVpbDQtd3NmY3BiMGFQTGlPNzMxRmFkTXBncURsbzBldGJaTzFWRHl3aGY3MWdJQ2FyWmtCdnFCeGRxZjMyc3h1c0FrcWZ1TTB5Wjk5SnlpbXBDUU5zN29Xdm1jTW9wenEtb0JoY3XSAf4BQVVfeXFMTUNFeE5hOXpHOFlpb2xEaXI0VG1WeVJLWWR1S0M1YWNqeVZWY0ZyTi1wbTYwS2poNmh5UmJzZm9JVU10V2RJeHI4WjNGdGhFNVBGSTBaNWhNS1BxbWQ5WmhVQzBqRzN0UTU1N1RzX0p1UVNMODFTaGpTVlh0N1NnVnpfVk5oQTczekMzVFhSLUh6dkl3akJlaGNSZmV2cHdmX09ia3REN1ItV0JjbWphVVptRjBkT2ZGbktKQjVhZ3MzemhoMUNiendhNk9IdjFJQWlrZEY5bVRRVVBaOVE4aXhUeVhfcENzaHNId2c2RmJyS0xuVmFVTVk0bVZ6d1E?oc=5",
+      "thumb": "",
+      "rating": "",
+      "overview": ""
+    },
+    {
+      "title": "New OTT releases this week: Here’s the platform wise-look",
+      "language": "Telugu",
+      "published": "Sun, 20 Dec 2026 00:15:07 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbUIzampSTEVPb25sd1lHODc1UGM5TUNjb29oenpjc2dOZGVXMTVkcU03eHVram9BcTlTOVFGNE5JLUg2UndpWEU0cjlUS0lrSEJGcHctUi04c3pjaVVOOFdaZlJoVjJVSjJlTjg2ci1JQlNXeVhudmVpeXpMVU5xempQSnpRaFVJS1JtS3UyWUxoZnZNUkJ2anJVV3lZZm1uY3RJLU9QVTk3OUnSAbABQVVfeXFMUDRsQVJRZ1pFTUVPREVPeFFkLVVPRUgxazV4RTVTVDJjRm9iNV93ZGRNakY1TnNkOFREYW1kekpjV0RxYzFyZzZfcUd4RC1mXzh6U243cUFsb014SEZJWV9jU2p6ekZQQ04zZVVVd01HTWlKRWZjUW5qYVRYZ3NERDlyTTlnN0h5REcySmVjQ2lYTjJ6aVJ1TlpTNkRTa0N6MVBDV0pEcl9wWnhlQ1poOXI?oc=5",
+      "thumb": "",
+      "rating": "",
+      "overview": ""
+    },
+    {
+      "title": "South Indian OTT releases to stream this week: Nani's The Paradise, Dorothy, Dhoomakethu and more",
+      "language": "Telugu",
+      "published": "Fri, 23 Oct 2026 07:00:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOMGpONUFrSWJOYkhsU1FXQkhDTDBPRzI5OWtxSnV3VU56TDVtNmdlcEtRXzBYaEVKTEVxb3NQdzJuV0FXaTU2VnZyZC1CZllTaTIwdGpfeXRyWjRsWGR4Y0lGY1JHdDF2Q0JUVDZ5YnB1TkdCSWRjY1prUmpVOFl6NW1IVEJxblRjUk90ZldPS2thNzJxdjU2TUVJbnRhSnVob01XSEFnTGtqM0FxMUR5dlFCbmdkd0IzWW9kR2NET2pBTUFadmRQQmt6dS1tRy1RRDJySmYwZnRVOWIyRXhrN3RrdTN1aHM0TmF4aG9R0gH7AUFVX3lxTE1oNmpGZ2RvdEQ5dFJfTUV5YkZnaWgzUmNYT1ZlV3g0VnhyQ1pkTllFd1gzbE5QSElQb0gxR1gzOHpZWmRkS2s5b0FIZGJPTkhteEdzS3BlQnR4OEJtR1FBbFR3RVduWU1PX0VjVHJwaHJBR1hWUFIzNXVLZFJUcGhqUy16cFFFcDFqdmtNZ18zWnQ1YnFuaVMwbzMwUk9WR1VGaHE4aTQ2YUotMHFlVzdWRjBEUV95YWg2MlVnQUYtWGVRUWdxZlNsdllnZkI2d3NITElUQUZuVUh3RXdoaF9jQWpKaGJFNVN6ZzBQOXpGdzJhTHhVbF9qSXl3?oc=5",
+      "thumb": "",
+      "rating": "",
+      "overview": ""
+    },
+    {
+      "title": "OTT Releases for the Weekend",
+      "language": "Telugu",
+      "published": "Fri, 20 Nov 2026 08:00:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9oWTdjQTlGTTNSNVdXcVNXN2JIYjZrNTJBdjVYZFVSSFROYkhJTUtTaTBSSGF4YlpPX1ZXdlVBcWtVX2JJbmIyYndQN0drREZ4VWpYbUNfR0xkcXF4aUM4bEtMNEp0SFNIRXFNMVRB?oc=5",
+      "thumb": "",
+      "rating": "",
+      "overview": ""
+    },
+    {
+      "title": "New OTT releases this weekend: 9 new movies and shows coming on Netflix, JioHotstar, Prime Video and more",
+      "language": "Telugu",
+      "published": "Fri, 20 Nov 2026 08:00:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNREhQRVdyWUtiRjVHeklJZ0tnX3MyLUxsd240NzhRcnpSVnFHZ3ZHa3ZhcWV1aXRuY09NMDR1V0U0djBlU3JmaDh2S3JmZFBHZlhReV9MRm9CSjhYV2psSlEtMGMtaGpYTExBUnJ4OGZ4Um9ELU1sSzRndmR5bnk5di1BUGlaQW9nUFY2a0VoQXcxYmJxbmQ5THZlbnBWOWFqVWlqTFI1aDZjM0tRZEFGNEJoWjFGSGU2N3ZNR2FrTnpkbnRwS1JwRVNIZDlnT0oyRTkwRXRURVF6a1ZhRFF5dEtkbW5UUWV3R2RxbXIwZXRXeFo2aGExNkVTbWFPQjBoNjFkRk0xM0lnQ0JlZlpDOTBCV2ZZbDg?oc=5",
+      "thumb": "",
+      "rating": "",
+      "overview": ""
+    },
+    {
+      "title": "New OTT Releases This Week (October 19–25, 2026): The Paradise, Gajab Raat, Chaar Yaar & 32 More Movies and Series to Explore",
+      "language": "Telugu",
+      "published": "Tue, 20 Oct 2026 07:00:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPUzFhaDNKLVRTbzdsN2xQaGNSN19fdVQ5WmFxYm5HaTItUDZJdTdhbm1sMlBFMldLX3NGSHR2RHY2U2JqajRVb3dpX2UwZkkwRldsOFFVVmxHdGRWTGJQajFmcXE0SldwdW16dndoRVBnRGpRWWk1VmRmNkJJdjNidzFvVEhjMGlYUnZBaF9ZWjhZR2h6M0tzR3I1b0JfeDhxWmVTVGQ1V2hDbXpwMDlNbjY0V2lXY3Z4bnV2bWxxd202V3NwR05oS0s3Z0U2ZmlwMC1mVlRCaUdVTG1xTFE?oc=5",
+      "thumb": "",
+      "rating": "",
+      "overview": ""
+    },
+    {
+      "title": "Latest Malayalam OTT releases of the week: Cosmic Samson to Bachelor Party D’eux, new movies and shows on",
+      "language": "Tamil",
+      "published": "Wed, 23 Dec 2026 04:38:07 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxORFZiLVpYS3E5SFlSS3pBLThNRk01eDltSjZOemRVNGtsSzZWZlhpdVlzbFY1QmdkVXZBVDduUG95NFctLUxaenNNOHFJczBRSXVuNk55QWc0RW1EaGxTN3NMbDlLOWpoSlJISXEzYXc1SkI3akZObUMtLURjeXpPSEN6TnJxU3AxT1dMOE5ranRNcFg0LUw3QWktU2NlQW5mVFZ6eFpxeWJFS3BkZU16SHY0Y1JzYWNuX2lOSW9jRlB2ZVJSaExxMlQ3aUZyd21ZZXg4UlFQa3NtOWNMMmcxTGRmOTRlTDRUbk5IQ0JsZlR3WlN4S0huT05wSDZwWmZ5SjZYbEpQcHNPSVJlemlyT3NSOE5WR0pFdDR6QTY5Y0NHbFVzUDN4M25B0gGvAkFVX3lxTE9JdGdJRzBzSTRtcFdkOXZkV0VPQmNuSzVwVDJRUXotOWRqNUFxWndaZHY3VjNHRmNfZ190czEyQ0RESzI2MG03QXktMmFmM1I3bGxLUWJaSm9ZLV9xcGQ5TTc2emRzVWx2OXBrQjNIRTVNV1RVNUlQM3FHNm5XemtaaGpVQ2xLY1JqZGhIalFyWmhqVjJ0cDZtVXJYNERZZlExaHZmU3FhVEo2Y1F3eFhyd0k4dTE5aDhiTlRCREhUTFY4Y2t0aXpCOXdUNkZmdGxBcGpEQkEtV0VHbDRxb2diZjctRWdOdWZwVUdLSFo3RFdJYkNoMmR3OXFkRHNMcVl3bmhFb2tiVjFzRHBHLXdUS2c4eU9oRmQ1MWhwUmJZVHhiV1JHNGdYQXZiaHVhbw?oc=5",
+      "thumb": "",
+      "rating": "",
+      "overview": ""
+    },
+    {
+      "title": "South Indian OTT Releases This Week (Dec 21-27, 2026): 12 New Movies And Shows On ZEE5, Netflix, And More",
+      "language": "Tamil",
+      "published": "Tue, 22 Dec 2026 05:09:38 GMT",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOVEpZQmdsTkRBak8xWlZJUV9oUlRQYkppNVJYSEVHYW9QWTk4dVljVDNrYjRoVVFfejBadXJfM0VKSmlpR0ZIeGZRZHJXQ3dleUFMUzdHdFJTM2s5VGRoUUMtUHQtZXhhTnE3U2p5bWVyVjM5RWFUMTl2OHdqdHVFYmcxRmJ3bkxfRmVpbDQtd3NmY3BiMGFQTGlPNzMxRmFkTXBncURsbzBldGJaTzFWRHl3aGY3MWdJQ2FyWmtCdnFCeGRxZjMyc3h1c0FrcWZ1TTB5Wjk5SnlpbXBDUU5zN29Xdm1jTW9wenEtb0JoY3XSAf4BQVVfeXFMTUNFeE5hOXpHOFlpb2xEaXI0VG1WeVJLWWR1S0M1YWNqeVZWY0ZyTi1wbTYwS2poNmh5UmJzZm9JVU10V2RJeHI4WjNGdGhFNVBGSTBaNWhNS1BxbWQ5WmhVQzBqRzN0UTU1N1RzX0p1UVNMODFTaGpTVlh0N1NnVnpfVk5oQTczekMzVFhSLUh6dkl3akJlaGNSZmV2cHdmX09ia3REN1ItV0JjbWphVVptRjBkT2ZGbktKQjVhZ3MzemhoMUNiendhNk9IdjFJQWlrZEY5bVRRVVBaOVE4aXhUeVhfcENzaHNId2c2RmJyS0xuVmFVTVk0bVZ6d1E?oc=5",
+      "thumb": "",
+      "rating": "",
+      "overview": ""
+    },
+    {
+      "title": "OTT Releases during Christmas Weekend",
+      "language": "Tamil",
+      "published": "Thu, 24 Dec 2026 09:34:41 GMT",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB4ZUZldnlDUmhtVEk4RU5BQ3VCenJ0ZU5HR3M2TzhoT3U0MjhnTS1fX1BYb1VkcG1ETWt4RkZGRHUxd1d4VEVQLWQtM3NsSnJKYWlNcVFLSGRKMGpkaFVCRnF4Tmh4NXpyTEp2MGJldDk0dw?oc=5",
+      "thumb": "",
+      "rating": "",
+      "overview": ""
+    },
+    {
+      "title": "New OTT Releases This Week (November 16 to 22, 2026): The Vvaan, Dhindora 2, CULT and More Movies & Web Series to Watch",
+      "language": "Tamil",
+      "published": "Fri, 20 Nov 2026 08:00:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQaTZOLTZCR1RGLVBvR1ZEY21aeXkzVHVYQjBBMHQxUDd6NjVVbFE5MlI1aTlNUVpfd0RfOXFKTG8yVEZEZW9sM3BBaDRHdFBELWZKMDRDaFZBV3NUbFU5V1hrczFLSUtET24wMVpDeW5BMG1GMldRR2hSMjVQY1FadGw5UXFYeHdUb0x6TjJvQTBkT3dtcU96LV8yZ0kzYk8tOUs0b3pUY0dpS01UQjFLeUt4QlNVQlVWa2VDWHN0dER0VDJEeXpBYVB4a210ZzZ5d0FheUtMZw?oc=5",
+      "thumb": "",
+      "rating": "",
+      "overview": ""
+    },
+    {
+      "title": "New OTT Releases June 26, 2026: Baahubali Documentary, The Bear & More",
+      "language": "Tamil",
+      "published": "Fri, 26 Jun 2026 07:00:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNalY4N2dyRF9kXzlmblNhYXczN05lalFQTHBnTU1HajBSOXpQT19uMFVCakZob0tFZEplTGJYZkowSXhhOVh0dFZCTXVHZTBaM21aM0V1YkNoek1udmVuNWZiTGl6TGlIdUpDU21SWG5rWFBaVWtNOUR3SFlMOGxvbG5KMGxuZk1vYjFIUWJNSlNQUdIBlwFBVV95cUxQS3VZWElIbURHZ0ZSS1NSYjlmRmp3enZEZGd5bi1pVUVxOUdSejcxdXpGbl9SdVB2cnc3elVKNDhvRWxwbTA5RXFKSEJ3VWpCYzF5WUJnUm5XSzd4c3RMS3RCcDNrcWlKLU1LcjhjdzBBdDAxUjJLV2h3aHp5RFF4ak1sV3JuNlBnZkQzZDZ4elAycmxJZjhN?oc=5",
+      "thumb": "",
+      "rating": "",
+      "overview": ""
+    },
+    {
+      "title": "New OTT releases this weekend (Nov 27-Nov 29): 10 new movies and shows coming on Netflix, JioHotstar, Prime Video and more",
+      "language": "Tamil",
+      "published": "Fri, 27 Nov 2026 08:00:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxNSEN5UnBaOEc1R3VHX1VlOTlzN0hxekhTMU8wNE1IS2dVWHVhSjdiM3NGNzhtN09GVF9rZzkxQmNWa1g3Y0JjUF84S21Pc1p1bkdteHNuZlpUM1Fvc1BqOUQ2ZFduYnlIcGhLZkh6azREcFp6RHB5OWpzT2FaOHpsMzB5REdRRXFzQkNnenJ3aHZQRFNOTnZUaGhaOHA0WFFmMlh6ZndmS0JnelBUWmtFWHhsZFc0d01JTkZnWWpvUjJWN1BqUzY3NVhoLTEyS2YtOVEyc1BESjJ4d1RkTWlVbWg2cEt2OGJiNk51Njl4WkJIcF92WHBELVl0aHNBTnpIWFJPRUVhRDdqb19PQi1RMDJRUmVYSHozSmlET1F6T2xIY09UaXhDRXdRUXduUjVi?oc=5",
+      "thumb": "",
+      "rating": "",
+      "overview": ""
+    },
+    {
+      "title": "Latest Malayalam OTT releases of the week: Cosmic Samson to Bachelor Party D’eux, new movies and shows on",
+      "language": "Malayalam",
+      "published": "Wed, 23 Dec 2026 04:38:07 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxORFZiLVpYS3E5SFlSS3pBLThNRk01eDltSjZOemRVNGtsSzZWZlhpdVlzbFY1QmdkVXZBVDduUG95NFctLUxaenNNOHFJczBRSXVuNk55QWc0RW1EaGxTN3NMbDlLOWpoSlJISXEzYXc1SkI3akZObUMtLURjeXpPSEN6TnJxU3AxT1dMOE5ranRNcFg0LUw3QWktU2NlQW5mVFZ6eFpxeWJFS3BkZU16SHY0Y1JzYWNuX2lOSW9jRlB2ZVJSaExxMlQ3aUZyd21ZZXg4UlFQa3NtOWNMMmcxTGRmOTRlTDRUbk5IQ0JsZlR3WlN4S0huT05wSDZwWmZ5SjZYbEpQcHNPSVJlemlyT3NSOE5WR0pFdDR6QTY5Y0NHbFVzUDN4M25B0gGvAkFVX3lxTE9JdGdJRzBzSTRtcFdkOXZkV0VPQmNuSzVwVDJRUXotOWRqNUFxWndaZHY3VjNHRmNfZ190czEyQ0RESzI2MG03QXktMmFmM1I3bGxLUWJaSm9ZLV9xcGQ5TTc2emRzVWx2OXBrQjNIRTVNV1RVNUlQM3FHNm5XemtaaGpVQ2xLY1JqZGhIalFyWmhqVjJ0cDZtVXJYNERZZlExaHZmU3FhVEo2Y1F3eFhyd0k4dTE5aDhiTlRCREhUTFY4Y2t0aXpCOXdUNkZmdGxBcGpEQkEtV0VHbDRxb2diZjctRWdOdWZwVUdLSFo3RFdJYkNoMmR3OXFkRHNMcVl3bmhFb2tiVjFzRHBHLXdUS2c4eU9oRmQ1MWhwUmJZVHhiV1JHNGdYQXZiaHVhbw?oc=5",
+      "thumb": "",
+      "rating": "",
+      "overview": ""
+    },
+    {
+      "title": "South Indian OTT Releases This Week (Dec 21-27, 2026): 12 New Movies And Shows On ZEE5, Netflix, And More",
+      "language": "Malayalam",
+      "published": "Tue, 22 Dec 2026 05:09:38 GMT",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOVEpZQmdsTkRBak8xWlZJUV9oUlRQYkppNVJYSEVHYW9QWTk4dVljVDNrYjRoVVFfejBadXJfM0VKSmlpR0ZIeGZRZHJXQ3dleUFMUzdHdFJTM2s5VGRoUUMtUHQtZXhhTnE3U2p5bWVyVjM5RWFUMTl2OHdqdHVFYmcxRmJ3bkxfRmVpbDQtd3NmY3BiMGFQTGlPNzMxRmFkTXBncURsbzBldGJaTzFWRHl3aGY3MWdJQ2FyWmtCdnFCeGRxZjMyc3h1c0FrcWZ1TTB5Wjk5SnlpbXBDUU5zN29Xdm1jTW9wenEtb0JoY3XSAf4BQVVfeXFMTUNFeE5hOXpHOFlpb2xEaXI0VG1WeVJLWWR1S0M1YWNqeVZWY0ZyTi1wbTYwS2poNmh5UmJzZm9JVU10V2RJeHI4WjNGdGhFNVBGSTBaNWhNS1BxbWQ5WmhVQzBqRzN0UTU1N1RzX0p1UVNMODFTaGpTVlh0N1NnVnpfVk5oQTczekMzVFhSLUh6dkl3akJlaGNSZmV2cHdmX09ia3REN1ItV0JjbWphVVptRjBkT2ZGbktKQjVhZ3MzemhoMUNiendhNk9IdjFJQWlrZEY5bVRRVVBaOVE4aXhUeVhfcENzaHNId2c2RmJyS0xuVmFVTVk0bVZ6d1E?oc=5",
+      "thumb": "",
+      "rating": "",
+      "overview": ""
+    },
+    {
+      "title": "Tamil, Malayalam, Telugu And Kannada OTT Releases: Bouma, Donga Naa Koduku, Itlu Arjuna; Movies, Web Series To Watch This Weekend",
+      "language": "Malayalam",
+      "published": "Fri, 11 Dec 2026 08:00:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQRVBITHh2NlFaVU9uZzhzR1lTYUV0WVpuSGhmT0hfN1lkM2ZJZi1ZSW9uUFJERlRGRlNSZnIzZ0hoVUdCdUo4SGg5ZlBpOTZDdm9oekxOWUotRVZwaXJWWkpfb0NDNng3aWtINXZnRDhEUk5UR0Z1YnF4RlE3cUpLUFdoRmhpX2g3ZFZ0eUZ0V3o1OVd5akVjTmpabF90MHV3bG8zcXEzM3NZaWxWWXp2VWhEZ2g3eFhBd1RYVHdJVTJRcjFPT282VEExbVdsWE1CRFk1M3NuQTBHOE5hV2p1SWZsaS01TE5LWWpzeGxpYjJ6Unh3Z1dYTldYTjVlQQ?oc=5",
+      "thumb": "",
+      "rating": "",
+      "overview": ""
+    },
+    {
+      "title": "Latest Malayalam OTT releases March 2026 on Netflix, Prime Video, Sony LIV, JioHotstar and more",
+      "language": "Malayalam",
+      "published": "Tue, 17 Mar 2026 07:00:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPUExZLWY0YXh3LWd6ZlVZamV5RGwyNUFRX3B3RmN3NjNfaFRqRE1CY2RjUEFjV2tlZmJ2TGZDVndzd0xSVDZreGVIVjRuUG5jbkxoZE9Xc2YtcU5kYUYtWktHck1zOWg0ZUpBTmpPWE02UVRxN3Q0NG5CSzhQQ1RqRWoyQk1tdkE1dzZWWGlGTTF0bmFnSG53Rk5DRHhRbXRnSG5IbW13d1JoVGJVNUQ4amJjYkVBbVg5UHpQUlgxRE1LYmk0dkJ5aHM5enh4N2VZWlNUYTVLSUQ5RlB6R2ZRX2h2dV_SAeoBQVVfeXFMTjV5YmZhclE5US1uRlV5ZVFZbEJaRVpVMHI2c2s5dEt4eFNIblNkanNOM0EtVlFvbl9HMW1oWnAyTF9Yal9hc1hBN2RNZDRYbnRBRnFqSmZ3ZmpIM251SDBzdEFMQkZFdE10WTQtdW5jX2xNNFc1UnpaNEgtU2ZnbHh3bkZ2S05kN0JhcVQ2MDkxSm15S090dDFETVFpWkUwd1gwdVJONUktczBLYXVWUVZyQm9aRXFWVTMxb2JIOUpVaWlnS2dwek9GUmphZnNyX1FnRzg4TFR0YTFqaGlPbDlXU3YyMDNPLUdB?oc=5",
+      "thumb": "",
+      "rating": "",
+      "overview": ""
+    },
+    {
+      "title": "Law and Order to John Doe: Watch these latest Tamil, Malayalam, Telugu and Kannada OTT releases on Netflix",
+      "language": "Malayalam",
+      "published": "Wed, 09 Dec 2026 08:00:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQMXFpQkFpbmZDWmYxQ01EZ1ZSOGlEOTB0Z1ViN01lRVRsNmtGb2dSWEpHOWpJT2ZfNmN6TFlvS2dRZTVsRmxEajFfTFJHY2s5eTRQYk4xUVZsRENiZTZ4Nm84WjhtVjI3cGR0QktRNjZqdGtFWWt3U1g5Z0thczJxQ1FWZTh5S0drQUUtSk80RnViUjh4UHVITHZFRnYydlBhQjNBem12SjlSVGY3SHFnbjdScjh1WUJndzY0Ri1hVEdodElqVlF4Qkh2VG96dVgwT3dNUkRTaEZuVlpXa2dmTFFGUGZsSFFsbHc0dU5ZaDdNbC1Qc1RrNko4ck1lSVpJYkVxNUZfMWs3aUsxMFNZckhBaWFFYlRSV3owQ2lFTExQVFJrM0Y1Tk5CZklLUDJt0gG2AkFVX3lxTE1HNVhsRzNnbko4aFZ4a1RpTm9uTENBM1Y5cWFNWkxHZzFibDRPdGdhRUJiaHk1TXpJbENNdzg4S1BKRE5XOUFvVW54ZmY4T2U5UnZ1RkM5bUJxMzdZTE85ckd1V1RBUjdHOXNyMVlJOVV3RFJMSEtTRkVLZEZkQS1rNDNYRHBNU3U4V1c0UFRmdERweER2TDhwS25lcnFBWUIxX0dEbnhKZ0tmd3hQRXFMRjEtSDJZYWttSEZBc1B0RnRvMFNfSnlnbW9McEZFVUF0dXYwRFl1cFBjTVp5Y29wRDJfZVBpdW9CbkF5c2dhUGNOWjgyRHlaWHV5cGo4ZmFVa2tGQ01XalUwb1RQekRiMFJ4a0dDbXBGbVl0V0hYT01MUG8xQ2VJMXk1TlNWWkhjbE5FakE?oc=5",
+      "thumb": "",
+      "rating": "",
+      "overview": ""
+    },
+    {
+      "title": "Tamil, Telugu, Malayalam OTT releases this week: Mustafa Mustafa, 2BHK, Nee Forever & more to watch online",
+      "language": "Malayalam",
+      "published": "Wed, 29 Apr 2026 07:00:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNc3VxbnlscC00Zi1fczBfblZZTGVtekY0NVY0bTU1emdCeFdHNWcxOEJoNUZlX1ZNcmQyQjN3S090T3NJRzl0OXIySF8zclBqbXpUMjRQbWttZF9FT2c5MnFYUE9wMzFkNlY0YkF1WlVLV3FxX1dyNnFHd2pkckh0TEVxTjdHdEN4YUV5TU5BOE9KOXhYS0lRaWZkeHcxRkV3QTVqYmZOT2lPSFRpMGt5U01KMGxYaUtCTnpXT1BjRXM3SnNWd2R1UnFjVjhGZVRNdlNGcnNQaGZUZHVERnQzUGFaMGppaVduWU9vWEFlMNIB9AFBVV95cUxQd0pTS1E0WkRrbDhIVEZpa0FRUDh5V0JQdEUxMEZlekhEQ0dKbUUyUGFiUnRUMUlyQjVRd1pDeEJPdGgyZ2VycUpsdFpmd0Y3eXlyTlFYLXRReVFhVGU0V25DZ2ZpVXFhcW9QbFU5SUxqX28yRHRPLXlWVG1WYzFpQnZWTUNCVnBEbU1fRlhGSzJfNUZjWWNmdWdyOWlTTkpQOEVZZ1FqdEJrekdaWWRkUk12M212c3d2bDUtR3A3cUJqX1pTZzAxcW5lU3lhMk8xMUhKaXZjeVhMWUhMQl85QzNPTVM1bzdqbW9jMHh5WDlxeGFC?oc=5",
+      "thumb": "",
+      "rating": "",
+      "overview": ""
+    },
+    {
+      "title": "Latest Malayalam OTT releases of the week: Cosmic Samson to Bachelor Party D’eux, new movies and shows on",
+      "language": "Kannada",
+      "published": "Wed, 23 Dec 2026 04:38:07 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxORFZiLVpYS3E5SFlSS3pBLThNRk01eDltSjZOemRVNGtsSzZWZlhpdVlzbFY1QmdkVXZBVDduUG95NFctLUxaenNNOHFJczBRSXVuNk55QWc0RW1EaGxTN3NMbDlLOWpoSlJISXEzYXc1SkI3akZObUMtLURjeXpPSEN6TnJxU3AxT1dMOE5ranRNcFg0LUw3QWktU2NlQW5mVFZ6eFpxeWJFS3BkZU16SHY0Y1JzYWNuX2lOSW9jRlB2ZVJSaExxMlQ3aUZyd21ZZXg4UlFQa3NtOWNMMmcxTGRmOTRlTDRUbk5IQ0JsZlR3WlN4S0huT05wSDZwWmZ5SjZYbEpQcHNPSVJlemlyT3NSOE5WR0pFdDR6QTY5Y0NHbFVzUDN4M25B0gGvAkFVX3lxTE9JdGdJRzBzSTRtcFdkOXZkV0VPQmNuSzVwVDJRUXotOWRqNUFxWndaZHY3VjNHRmNfZ190czEyQ0RESzI2MG03QXktMmFmM1I3bGxLUWJaSm9ZLV9xcGQ5TTc2emRzVWx2OXBrQjNIRTVNV1RVNUlQM3FHNm5XemtaaGpVQ2xLY1JqZGhIalFyWmhqVjJ0cDZtVXJYNERZZlExaHZmU3FhVEo2Y1F3eFhyd0k4dTE5aDhiTlRCREhUTFY4Y2t0aXpCOXdUNkZmdGxBcGpEQkEtV0VHbDRxb2diZjctRWdOdWZwVUdLSFo3RFdJYkNoMmR3OXFkRHNMcVl3bmhFb2tiVjFzRHBHLXdUS2c4eU9oRmQ1MWhwUmJZVHhiV1JHNGdYQXZiaHVhbw?oc=5",
+      "thumb": "",
+      "rating": "",
+      "overview": ""
+    },
+    {
+      "title": "New OTT releases to watch this weekend: 10 new movies & shows on Netflix, JioHotstar, ZEE5 & more",
+      "language": "Kannada",
+      "published": "Fri, 18 Dec 2026 08:00:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOaVJ0SWdWX2ZWeW5Ldi11WVhldXNpQ2l0N0IyTUh6dkJCOXp0Ym15MGlURXRjUG0yRmZUREdVNklDS19SNy02UkV5Yk9acGdWczctN3d0Y3VNU1lqUy0wTXVCRUFPOFhCNEpUc0FUWkhXVW0xYlZrNUY0OGJCOFhETVhFRG9TMGNfQlRDSnN3SjJzekJLcnRwb2EwTHBBbDVpM0JwT3NZQU0tU3E1aEFjU0p4b0ZjaXpEZGJoN0xR?oc=5",
+      "thumb": "",
+      "rating": "",
+      "overview": ""
+    },
+    {
+      "title": "South Indian OTT Releases This Week (Dec 21-27, 2026): 12 New Movies And Shows On ZEE5, Netflix, And More",
+      "language": "Kannada",
+      "published": "Tue, 22 Dec 2026 05:09:38 GMT",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOVEpZQmdsTkRBak8xWlZJUV9oUlRQYkppNVJYSEVHYW9QWTk4dVljVDNrYjRoVVFfejBadXJfM0VKSmlpR0ZIeGZRZHJXQ3dleUFMUzdHdFJTM2s5VGRoUUMtUHQtZXhhTnE3U2p5bWVyVjM5RWFUMTl2OHdqdHVFYmcxRmJ3bkxfRmVpbDQtd3NmY3BiMGFQTGlPNzMxRmFkTXBncURsbzBldGJaTzFWRHl3aGY3MWdJQ2FyWmtCdnFCeGRxZjMyc3h1c0FrcWZ1TTB5Wjk5SnlpbXBDUU5zN29Xdm1jTW9wenEtb0JoY3XSAf4BQVVfeXFMTUNFeE5hOXpHOFlpb2xEaXI0VG1WeVJLWWR1S0M1YWNqeVZWY0ZyTi1wbTYwS2poNmh5UmJzZm9JVU10V2RJeHI4WjNGdGhFNVBGSTBaNWhNS1BxbWQ5WmhVQzBqRzN0UTU1N1RzX0p1UVNMODFTaGpTVlh0N1NnVnpfVk5oQTczekMzVFhSLUh6dkl3akJlaGNSZmV2cHdmX09ia3REN1ItV0JjbWphVVptRjBkT2ZGbktKQjVhZ3MzemhoMUNiendhNk9IdjFJQWlrZEY5bVRRVVBaOVE4aXhUeVhfcENzaHNId2c2RmJyS0xuVmFVTVk0bVZ6d1E?oc=5",
+      "thumb": "",
+      "rating": "",
+      "overview": ""
+    },
+    {
+      "title": "Latest OTT releases this week (December 21 - December 27): 9 new shows and movies on Netflix, JioHotstar,",
+      "language": "Kannada",
+      "published": "Tue, 22 Dec 2026 01:09:46 GMT",
+      "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPSUt2V2lVRjVDNGRBakdxZzZjbDlEc3BNbG1yeEViVXB2UkJObDFvU2ZPVGd1djNHeENSN002ckgtdmRDNURFV0pSdWk3TElnREIxUW45ZFlkU3lxMmFwTm1ZTGpuWFhER2RBWDgyUzRRUVRpVTZ0Y1pDUXRCajVJNmlUOWkwd09QSTJ0cHpOMFdsY3RyaHNIZVJVN09nSHFRNzd1SWtoemRicHVpTDM0V2ZhYVFRQjc4bFRuQl9odFU2TTFLODVHSDNYMUFIWXkwaVV0ekN1bEE3OWVGby1FQW5ESGJoM0JiTnAyRDNtaXZGR3BLTE9XS2RqXy1GQ0R6c3RhaDl5aXNoOVpNWEFuM3BYb2lkRmpkLVHSAZ8CQVVfeXFMTXNBYUZFbHRlMlZycWRQcG1HNnZPeV9CNURBSm1FcWpiLTdGblRvQXpkcGY2dzFxeGExb2RYOXRDeUQ1bVpYNGxqWm95QkxWbkhlQ2dxbXg2Q0lhcnhwSldoc092YXJtRzgyLUtIT3hfVjlDVEwzS3A4emxVdjVaOWNHWmJPSFd0d3lONklNcnFxRXBHa2JOSzgyMm15b2VWWnhFdkNMVDd4QnFLbTFVTGYtbjFHS3BGMDV5OTJ6c1ZSRWpuNWhkdWxKekFoTndqZXlGLVdrWlJ2eElDbVBoMHdzRWpodUwtR09FZ08zMHNLVGhYYWlrenhCcE5kS0R5Y1VVZnlQOEFaQy04MFlfb1VVVzVHLXdxSjBJNEVRTzQ?oc=5",
+      "thumb": "",
+      "rating": "",
+      "overview": ""
+    },
+    {
+      "title": "New OTT Releases This Week (November 2 to 8, 2026): Featuring Meesaya Murukku 2, I'm Game, Blind Game and More",
+      "language": "Kannada",
+      "published": "Tue, 03 Nov 2026 08:00:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVUh0blU2bWpoUXFhTjhtdVBpUGdGb01BOTg3V1Zsb1gtTTRGbUs4NFBQR1d6dDVPc09sa2E4OC0yV3NuZFlrT1JRSHZMZU5JRnEydG1lSEx5YWhQalk3WGhXZHhjVmZrYklsWG1mMEtGOFl2Tm10cFdfMEdONWw3bk1NM2Y0MFJneXA2U2JmekRWOUpfdzdhVzR4c1pYN2VMbGRLOGFRNGJwS3ZuM1YxM2xEMTRiZnJ2NDlXVDQ0RHA4dDVCUnROUlZZVk4?oc=5",
+      "thumb": "",
+      "rating": "",
+      "overview": ""
+    },
+    {
+      "title": "Netflix to Prime Video: 9 new OTT releases to watch this weekend",
+      "language": "Kannada",
+      "published": "Sat, 28 Nov 2026 08:00:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNR0xlWVJhSjMtLVlrdUd4TjRjT0R3TzlwbEllMk4wZ1VBSzRWZ09DdEtNQmtTUHlKeDgyR3FieUY3cEJJTDlJTHY5VEktY3lUdDhkYXN3aVpNSTZlbXEyTWRDZUJpRS1nWjd5NDFZMXA3blJXaVVnS29jRzk0eEFzdXJpbG9vUG9VVnB5RDlWWExnb3hBRGxoWktFWdIBoAFBVV95cUxNY0ctbGJNWk1STExXRXNaaXdWM0pwSFQ5NlNXV2lwMy1PLVhBZW5lN29sejJfdU9VQUJfQ1F1cGVheXdqM2JEX1FvSWg1Z1VOWFRXUGE4ak5CanotdU01dk4wQ2loZ3dGdW1JRmJiVEZSNlVMd0prY05zRlU2S1I0SUZkTzg0VHBMU0U3VDRCSHFxQ2RqcUNJcXNoY1hKOURL?oc=5",
+      "thumb": "",
+      "rating": "",
+      "overview": ""
+    },
+    {
+      "title": "OTT Releases This Week (December 28, 2026- January 4, 2027): New Movies and Web Series on Netflix, Prime...",
+      "language": "Korean",
+      "published": "Mon, 28 Dec 2026 07:10:50 GMT",
+      "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOclU4RmxPbkExaWdmdnVVdUFxdGtUeE1CN0FNMU9WbXZ4aFg3SVJfYlk2cW5qcWw1Z09FY0xmZHB6RktYSmRGWkctVXBYZ2dqTG5IRDBxRnFUQjBDWkRFYmNJVDFVMzQtZWk2RWF5TGxzTm50QkpTV2E4dVdQWUpLNmpSSl9YYWlDY3ltU2JEYUdFQ0tzRjMxdDY5am9LMHI2OEVDX0tSOU9PZklSZE5KUjdJZTZYZnExMElRSzJ0TTlPS0h3ejE2dzRkNkprTU5OQXg1S3RkdUJtNWlPMkZhRm1HRXNsYmJQVTJoUzZjQlFXQnYxNzdLTjhTYk53Ym96OEEyOEYtZnF2SmFOYklWa190QWRqS1XSAZwCQVVfeXFMUDkyVkNvQzlNVDlJVV82MmI1ZGt1YmpmN21VemNaOEQyZmlKblZPYjZWakdqQVJrbHIwTG5NX2xlSDc3QXJkR0tnSXpJZFFudmZWdkZET0w3akJlWnVnSm9wa2tFdEFaaW5qTEtDOVJUTG03ekRzZmdmVFg0LXg5d0hzbHdJY2ZDQjBDYThTQkZKY3JGaFN0Nlloc2J4UWNiYV9WMzlfcTVNM3l2M1dkOW03dENLWXJ6MUJ1YzVXVmw4NDNpalFkNGVVVnA3RGhGeURJaGFLNjcwcGpZV0ItcWkyZ21qa2pvZWhxLUFRWlBxaDBJWXBpdU9kaTVxeG5iMmZRTDJEeDJHVjUxMkFudVRIZ3NRVGtNVFNtaWI?oc=5",
+      "thumb": "",
+      "rating": "",
+      "overview": ""
+    },
+    {
+      "title": "New OTT releases this weekend: 10 new movies and shows coming on Netflix, JioHotstar, Prime Video and more",
+      "language": "Korean",
+      "published": "Fri, 25 Dec 2026 09:21:05 GMT",
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQcHdvMWRFU2JOOFpZWTVGZmRRUVM5TGpUa1kzdTBBN2lmLTRVYWhIX3JHYmY3WHgydXVHdkNKS1dSeTNJanJ2QnRfMDhnXzJfTkVwenN2aWp5c3pLUWhJWXoxNmZYSU11VXMwMU9YS0M1OFRuODk4cEVLSzdnd3FnaE9teFhadTRMR0pFMTlCX1NOb05GdkQ3eS1VcWFfR0djdmFrMmxEbzl6Z1ZONzBxalRmcVNfcFlaaUVOZDZ2NUdHZ2FTQUllTnk1dUZrTFo0OHRTV0xRcm1rOTlDOEJuSXBPU01qUTBEcjQweE5IZklJbHR6T2VYeHZ3?oc=5",
+      "thumb": "",
+      "rating": "",
+      "overview": ""
+    },
+    {
+      "title": "New OTT releases to watch this weekend: 9 new movies & shows on SonyLIV, Netflix, JioHotstar & more",
+      "language": "Korean",
+      "published": "Fri, 11 Dec 2026 08:00:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOXzVPbC1IcEZEUjhWamJCNkp6bklEdDdqaGRhX1BfcVROR1Q3MGhyZHNwQ1I3MGRCZ1ppb1luWGlqamVmREpEV2JrbFpSSXZYYWZMdUFHQXRYb2tMaU9NWEM4Yk14OGpaSy1QRXA2NFZZNGIwNDZValZVLUtqVDNkQl93WHI4Y0kyQ2djZ0dEWVQwS2hWaU1NQm9qVVFEWUhSZkRwY05Gc2JIOHk3QVZZRGx5NDZVZUNNTGhvSExidlFjb0w3QTBKR2l4UWI?oc=5",
+      "thumb": "",
+      "rating": "",
+      "overview": ""
+    },
+    {
+      "title": "New OTT Releases This Week (December 14-20, 2026): 9 New Shows And Movies On Prime Video, JioHotstar And More",
+      "language": "Korean",
+      "published": "Mon, 14 Dec 2026 08:00:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQcmM3a3Nhby05VTUyVGhaeHZxOFo3NzRYQ212bFpkUWN6MGJ2enBKUDZXYnF3d2lkaEUxZkZPcE1GUTdLcDQweVcyNGt1OF96WWh3bUxJd0RCMTVGVVRWVGhtQnF0MEJETXNVdlhXU0lkeEhWdERYUmZ4Y01taFpQQkdSbjhqMkEzOUZKWGNDV0FEZVNnbXJaU3JWNjM2U3lES0prY2ZuQUhYdk1lYnhiQkR4eWh3Y2dpUXJsd21ZelBGOXNyLWMzalNmdmNDNkI1c05mVjdDUVdrVk5OQzQ1Ti1WM3JhaXR1ZjRJaEtzeURrdFZXT1lv0gGEAkFVX3lxTE5pX3l3cjluV2ItODVJcTl3UGp0eGdHcF91ZmlBTHo4X2JOOVN2dy1lTGVvS0otVENEaFJySnRDOTVlWHdYWEE2VWhWaUEwdG5pelVyUjZPTm5ucWtSNVlub0ZadUl6RUZoQnFsTGhVTlFMd3RjcERhaGtfajhUbjZ6dGd6RkNQajZpRW9HdU81c2c0NnZLU0dMdGFfOS12OTZ3ZUVKcEp3MndZRUtfSXdSTWdfUWIzcmRVb2Nzb1NFNFRCLU81NnFwd2M4M0tjVjJHcXp0STlsc0MwY1o2VDdnM0txeEtjeHVhSmZTWk96S0tmU3NRLTVOX1dtYWdiWmxaTmJT?oc=5",
+      "thumb": "",
+      "rating": "",
+      "overview": ""
+    },
+    {
+      "title": "Latest OTT releases (November 2-November 8): 22 new movies and TV shows on Netflix, Prime Video, JioHotstar and more",
+      "language": "Korean",
+      "published": "Thu, 05 Nov 2026 08:00:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRWJqV3otNDA4QUo5ZXNOc2oyeU9EVWJMY2FMcTVvcVZWWWZoZTZva21yTDNxdklzTVhkYmZ3cFFYSF9yLWZ4U1JhVEluaTg1RGwzdk9abGQ4b0JiSHptdFhmQnotZFVKanNPbVFnSER4aDYtbTJLZXRWVk9ONUljUnA1QzlLay1GbWRRMjJ5MFExY3l1X0J0Zk5tdFNMSExqd3VERHpQYlRKUHFfM2dfV0tHWXg1ZEU?oc=5",
+      "thumb": "",
+      "rating": "",
+      "overview": ""
+    },
+    {
+      "title": "OTT releases this week (December 11, 2026): Bad Day, Aaram and more on Netflix, Jio Hotstar, Sony LIV",
+      "language": "Korean",
+      "published": "Fri, 11 Dec 2026 08:00:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxObjRmcEVtUkdJaW1adFQ5b09BczA0TnB5YUFxMWdkUlV2TW9NOGZVc1pQNWRReVZ1T1dQSXVQQ2JCU3lOaUh2cmxBVm5TZ1VEeDBnLUxUZGVaU0REWDZKcUM2WmV4R3dWQVF6cERLd09ubkNncTVGMlR3Q3VpQmExREtfcDhqN0VxTF9IOWpPaFhiVHBXR2dwcUR0dVN4eEJ2cmc2bkpoN2stM1Q2NktyMmpkSlFMU3U2RlVpTm03YmlPRG1CblE4cHAxNW5oRjVoQnRtek1tRXFWTmluTkkteW5yeXVyRnBWd3NmdUxLYnZ3WEQ0cVHSAfsBQVVfeXFMTnhGS0p2ZUl1dXlBZVZmU1hIR0trOXJjdFJqeDd1ZEg2QjhjMTdWNGxlVWNLQ1FYeG9pcVlXckZwQUNnNkUxUm9ESnZITVpBejU3TEM4LW9TWEsxNU93NzRvT0t2ellHYVplbW1Fel83OHZ5MXZVempidDVXZFlsRXNGb2ZfRGJ4cHB2dnVZd0FCcDFjVzluQkR1VkQ5dmliazBESjl3UkkyaHhJNDBIUEtnNmFQUU1UaE9xQVQ3MlNHX3FQVk84RFBxMmpDUlVxb3JNT045T0xjMm96alBBdXhBLUQ3TnFpT3dOTGZkekUwbGdCMWlzTERLblk?oc=5",
+      "thumb": "",
+      "rating": "",
+      "overview": ""
+    }
+  ]
+}
