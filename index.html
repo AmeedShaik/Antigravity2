@@ -3,115 +3,177 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>OTT Weekly Watchlist — Latest Movies & Web Series</title>
+  <title>OTT Weekly Watchlist — IMDb Style</title>
   <style>
     :root {
-      --bg: #0b0d13;
-      --surface: #141824;
-      --surface-hover: #1b2131;
-      --border: #252c3f;
-      --text: #f1f5f9;
-      --muted: #94a3b8;
-      --accent: #6366f1;
-      --accent-glow: rgba(99, 102, 241, 0.25);
-      --green: #10b981;
-      --amber: #f59e0b;
-      --netflix: #e50914;
-      --prime: #00a8e1;
-      --hotstar: #0f766e;
-      --sonyliv: #7c3aed;
-      --zee5: #db2777;
+      --bg: #121212;
+      --surface: #1a1a1a;
+      --surface-hover: #242424;
+      --border: #2c2c2c;
+      --text: #ffffff;
+      --muted: #b3b3b3;
+      --gold: #f5c518;
+      --gold-hover: #e2b616;
+      --blue: #5799ef;
+      --green: #2ecc71;
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
 
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
-      background: radial-gradient(circle at top right, #171c2e 0%, var(--bg) 55%);
+      font-family: Roboto, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+      background: var(--bg);
       color: var(--text);
       min-height: 100vh;
-      line-height: 1.5;
+      line-height: 1.45;
     }
 
-    .container {
-      max-width: 1200px;
+    /* Top IMDb-style Navbar */
+    .navbar {
+      background: #121212;
+      border-bottom: 1px solid var(--border);
+      padding: 12px 20px;
+      position: sticky;
+      top: 0;
+      z-index: 40;
+    }
+
+    .nav-inner {
+      max-width: 1240px;
       margin: 0 auto;
-      padding: 28px 20px 60px;
-    }
-
-    header {
       display: flex;
       flex-wrap: wrap;
-      justify-content: space-between;
       align-items: center;
-      gap: 16px;
-      margin-bottom: 24px;
+      justify-content: space-between;
+      gap: 14px;
     }
 
-    .brand h1 {
-      font-size: 1.75rem;
-      font-weight: 800;
-      letter-spacing: -0.02em;
-      background: linear-gradient(135deg, #fff 30%, #a5b4fc 100%);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
+    .logo {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
     }
 
-    .brand p {
-      color: var(--muted);
-      font-size: 0.9rem;
-      margin-top: 2px;
+    .logo-badge {
+      background: var(--gold);
+      color: #000;
+      font-weight: 900;
+      font-size: 1.05rem;
+      padding: 4px 9px;
+      border-radius: 5px;
+      letter-spacing: -0.03em;
+    }
+
+    .logo-text {
+      color: #fff;
+      font-weight: 700;
+      font-size: 1.05rem;
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
     }
 
     .btn {
       display: inline-flex;
       align-items: center;
-      gap: 8px;
-      padding: 10px 16px;
-      border-radius: 10px;
+      justify-content: center;
+      gap: 6px;
+      padding: 8px 14px;
+      border-radius: 6px;
       border: 1px solid var(--border);
       background: var(--surface);
       color: var(--text);
-      font-size: 0.875rem;
+      font-size: 0.85rem;
       font-weight: 600;
       cursor: pointer;
+      text-decoration: none;
       transition: all 0.15s ease;
     }
 
-    .btn:hover { background: var(--surface-hover); border-color: #3b4664; }
-    .btn-primary {
-      background: var(--accent);
-      border-color: var(--accent);
-      box-shadow: 0 4px 16px var(--accent-glow);
-    }
-    .btn-primary:hover { background: #4f46e5; border-color: #4f46e5; }
+    .btn:hover { background: var(--surface-hover); }
 
-    .stats-bar {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
-      gap: 12px;
-      margin-bottom: 24px;
+    .btn-gold {
+      background: var(--gold);
+      color: #000;
+      border-color: var(--gold);
+      font-weight: 700;
     }
 
-    .stat-card {
-      background: var(--surface);
+    .btn-gold:hover { background: var(--gold-hover); border-color: var(--gold-hover); }
+
+    .container {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 24px 20px 60px;
+    }
+
+    /* Featured Hero */
+    .hero {
+      background: linear-gradient(110deg, #1f1f1f 0%, #141414 60%, #26200b 100%);
       border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 14px 16px;
+      border-left: 4px solid var(--gold);
+      border-radius: 10px;
+      padding: 22px 24px;
+      margin-bottom: 24px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
     }
 
-    .stat-label { font-size: 0.75rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.05em; }
-    .stat-value { font-size: 1.5rem; font-weight: 700; margin-top: 4px; }
+    .hero-tag {
+      color: var(--gold);
+      font-size: 0.75rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 6px;
+    }
 
+    .hero h1 {
+      font-size: 1.55rem;
+      font-weight: 800;
+      margin-bottom: 6px;
+    }
+
+    .hero p {
+      color: var(--muted);
+      font-size: 0.9rem;
+      max-width: 680px;
+    }
+
+    .hero-stats {
+      display: flex;
+      gap: 18px;
+    }
+
+    .h-stat {
+      text-align: center;
+      background: rgba(255,255,255,0.04);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 10px 16px;
+      min-width: 90px;
+    }
+
+    .h-stat-val { font-size: 1.35rem; font-weight: 800; color: var(--gold); }
+    .h-stat-lbl { font-size: 0.72rem; color: var(--muted); text-transform: uppercase; }
+
+    /* Controls */
     .controls {
       background: var(--surface);
       border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 16px;
+      border-radius: 10px;
+      padding: 14px 16px;
       margin-bottom: 24px;
       display: flex;
       flex-direction: column;
-      gap: 14px;
+      gap: 12px;
     }
 
     .week-tabs {
@@ -121,22 +183,23 @@
     }
 
     .tab {
-      padding: 8px 14px;
-      border-radius: 8px;
-      border: 1px solid transparent;
+      padding: 7px 14px;
+      border-radius: 20px;
+      border: 1px solid var(--border);
       background: transparent;
       color: var(--muted);
-      font-size: 0.875rem;
+      font-size: 0.84rem;
       font-weight: 600;
       cursor: pointer;
       transition: all 0.15s;
     }
 
-    .tab:hover { color: var(--text); background: rgba(255,255,255,0.04); }
+    .tab:hover { color: #fff; border-color: #555; }
     .tab.active {
-      background: rgba(99, 102, 241, 0.15);
-      color: #a5b4fc;
-      border-color: rgba(99, 102, 241, 0.35);
+      background: var(--gold);
+      color: #000;
+      border-color: var(--gold);
+      font-weight: 700;
     }
 
     .filter-row {
@@ -146,143 +209,207 @@
       align-items: center;
     }
 
-    .search-box {
-      flex: 1 1 240px;
-      position: relative;
-    }
+    .search-box { flex: 1 1 220px; }
 
-    .search-box input {
+    .search-box input, select {
       width: 100%;
-      padding: 10px 14px;
-      border-radius: 9px;
+      padding: 9px 12px;
+      border-radius: 6px;
       border: 1px solid var(--border);
-      background: var(--bg);
-      color: var(--text);
-      font-size: 0.875rem;
+      background: #101010;
+      color: #fff;
+      font-size: 0.86rem;
       outline: none;
     }
 
-    .search-box input:focus { border-color: var(--accent); }
+    select { width: auto; cursor: pointer; }
+    .search-box input:focus, select:focus { border-color: var(--gold); }
 
-    select {
-      padding: 10px 12px;
-      border-radius: 9px;
-      border: 1px solid var(--border);
-      background: var(--bg);
-      color: var(--text);
-      font-size: 0.875rem;
-      outline: none;
-      cursor: pointer;
+    /* Section Header */
+    .section-header {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 16px;
     }
 
+    .section-bar {
+      width: 4px;
+      height: 22px;
+      background: var(--gold);
+      border-radius: 2px;
+    }
+
+    .section-header h2 {
+      font-size: 1.25rem;
+      font-weight: 700;
+    }
+
+    /* IMDb-Style Cards Grid */
     .grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
-      gap: 16px;
+      grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+      gap: 18px;
     }
 
     .card {
       background: var(--surface);
       border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 18px;
+      border-radius: 10px;
+      overflow: hidden;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      gap: 14px;
       transition: transform 0.15s ease, border-color 0.15s ease;
     }
 
     .card:hover {
-      transform: translateY(-2px);
-      border-color: #3b4664;
+      transform: translateY(-3px);
+      border-color: #444;
     }
 
-    .card.watched { opacity: 0.65; }
+    .card.watched { opacity: 0.68; }
 
-    .card-top {
+    /* Poster Header */
+    .poster {
+      height: 115px;
+      padding: 12px 14px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+      background: linear-gradient(135deg, #27272a 0%, #18181b 100%);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .poster.plat-Netflix { background: linear-gradient(135deg, #450a0a 0%, #18181b 100%); }
+    .poster.plat-Prime { background: linear-gradient(135deg, #0c4a6e 0%, #18181b 100%); }
+    .poster.plat-JioHotstar { background: linear-gradient(135deg, #134e4a 0%, #18181b 100%); }
+    .poster.plat-SonyLIV { background: linear-gradient(135deg, #3b0764 0%, #18181b 100%); }
+    .poster.plat-ZEE5 { background: linear-gradient(135deg, #500724 0%, #18181b 100%); }
+
+    .poster-top {
       display: flex;
       justify-content: space-between;
-      align-items: flex-start;
-      gap: 10px;
+      align-items: center;
+      gap: 8px;
     }
 
-    .badges { display: flex; flex-wrap: wrap; gap: 6px; }
-
-    .badge {
-      font-size: 0.72rem;
-      font-weight: 700;
-      padding: 3px 8px;
-      border-radius: 6px;
+    .plat-pill {
+      font-size: 0.7rem;
+      font-weight: 800;
       text-transform: uppercase;
-      letter-spacing: 0.04em;
-    }
-
-    .plat-Netflix { background: rgba(229, 9, 20, 0.18); color: #ff6b6b; border: 1px solid rgba(229, 9, 20, 0.35); }
-    .plat-Prime { background: rgba(0, 168, 225, 0.18); color: #38bdf8; border: 1px solid rgba(0, 168, 225, 0.35); }
-    .plat-JioHotstar { background: rgba(15, 118, 110, 0.25); color: #2dd4bf; border: 1px solid rgba(45, 212, 191, 0.35); }
-    .plat-SonyLIV { background: rgba(124, 58, 237, 0.2); color: #c4b5fd; border: 1px solid rgba(124, 58, 237, 0.35); }
-    .plat-ZEE5 { background: rgba(219, 39, 119, 0.2); color: #f472b6; border: 1px solid rgba(219, 39, 119, 0.35); }
-    .plat-Other { background: rgba(148, 163, 184, 0.18); color: #cbd5e1; border: 1px solid rgba(148, 163, 184, 0.35); }
-
-    .type-badge {
-      background: rgba(255,255,255,0.06);
-      color: var(--muted);
-      border: 1px solid var(--border);
-    }
-
-    .date-tag {
-      font-size: 0.78rem;
-      color: var(--muted);
-      white-space: nowrap;
-    }
-
-    .card h3 {
-      font-size: 1.1rem;
-      font-weight: 700;
-      margin-top: 8px;
+      padding: 3px 8px;
+      border-radius: 4px;
+      background: rgba(0, 0, 0, 0.55);
       color: #fff;
+      border: 1px solid rgba(255,255,255,0.15);
     }
 
-    .meta {
-      font-size: 0.8rem;
-      color: #a5b4fc;
-      margin-top: 4px;
+    .rating-pill {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--gold);
+      background: rgba(0, 0, 0, 0.6);
+      padding: 3px 8px;
+      border-radius: 4px;
+    }
+
+    .poster-title {
+      font-size: 1.05rem;
+      font-weight: 800;
+      color: #fff;
+      line-height: 1.25;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .card-body {
+      padding: 14px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .meta-line {
+      font-size: 0.78rem;
+      color: var(--blue);
+      font-weight: 600;
     }
 
     .desc {
-      font-size: 0.86rem;
+      font-size: 0.83rem;
       color: var(--muted);
-      margin-top: 8px;
       display: -webkit-box;
       -webkit-line-clamp: 3;
       -webkit-box-orient: vertical;
       overflow: hidden;
     }
 
-    .card-actions {
+    .card-footer {
+      padding: 12px 14px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .watch-row {
       display: flex;
       gap: 8px;
-      padding-top: 10px;
-      border-top: 1px solid var(--border);
+    }
+
+    .watch-btn {
+      flex: 1;
+      text-align: center;
+      padding: 8px 10px;
+      border-radius: 6px;
+      background: var(--gold);
+      color: #000;
+      font-size: 0.82rem;
+      font-weight: 800;
+      text-decoration: none;
+      transition: background 0.15s;
+    }
+
+    .watch-btn:hover { background: var(--gold-hover); }
+
+    .imdb-btn {
+      padding: 8px 10px;
+      border-radius: 6px;
+      background: #252525;
+      color: var(--gold);
+      border: 1px solid #383838;
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .imdb-btn:hover { background: #303030; }
+
+    .action-row {
+      display: flex;
+      gap: 8px;
     }
 
     .action-btn {
       flex: 1;
-      padding: 8px 10px;
-      border-radius: 8px;
+      padding: 6px 8px;
+      border-radius: 6px;
       border: 1px solid var(--border);
-      background: var(--bg);
+      background: #121212;
       color: var(--muted);
-      font-size: 0.8rem;
+      font-size: 0.76rem;
       font-weight: 600;
       cursor: pointer;
-      transition: all 0.15s;
     }
 
-    .action-btn:hover { color: var(--text); border-color: #475569; }
-    .action-btn.saved { background: rgba(245, 158, 11, 0.15); color: var(--amber); border-color: rgba(245, 158, 11, 0.4); }
-    .action-btn.done { background: rgba(16, 185, 129, 0.15); color: var(--green); border-color: rgba(16, 185, 129, 0.4); }
+    .action-btn:hover { color: #fff; border-color: #555; }
+    .action-btn.saved { color: var(--gold); border-color: var(--gold); background: rgba(245, 197, 24, 0.1); }
+    .action-btn.done { color: var(--green); border-color: var(--green); background: rgba(46, 204, 113, 0.1); }
 
     .empty {
       grid-column: 1 / -1;
@@ -291,14 +418,14 @@
       color: var(--muted);
       background: var(--surface);
       border: 1px dashed var(--border);
-      border-radius: 14px;
+      border-radius: 10px;
     }
 
     /* Modal */
     .modal-backdrop {
       position: fixed;
       inset: 0;
-      background: rgba(0, 0, 0, 0.7);
+      background: rgba(0, 0, 0, 0.75);
       display: none;
       align-items: center;
       justify-content: center;
@@ -309,50 +436,61 @@
     .modal {
       background: var(--surface);
       border: 1px solid var(--border);
-      border-radius: 16px;
+      border-radius: 12px;
       width: 100%;
       max-width: 460px;
       padding: 22px;
     }
-    .modal h2 { font-size: 1.2rem; margin-bottom: 14px; }
+    .modal h2 { font-size: 1.2rem; margin-bottom: 14px; color: var(--gold); }
     .form-group { margin-bottom: 12px; }
-    .form-group label { display: block; font-size: 0.8rem; color: var(--muted); margin-bottom: 5px; }
+    .form-group label { display: block; font-size: 0.78rem; color: var(--muted); margin-bottom: 4px; }
     .form-group input, .form-group select, .form-group textarea {
       width: 100%;
       padding: 9px 12px;
-      border-radius: 8px;
+      border-radius: 6px;
       border: 1px solid var(--border);
-      background: var(--bg);
-      color: var(--text);
-      font-size: 0.875rem;
+      background: #101010;
+      color: #fff;
+      font-size: 0.86rem;
     }
     .modal-actions { display: flex; justify-content: flex-end; gap: 10px; margin-top: 16px; }
   </style>
 </head>
 <body>
-  <div class="container">
-    <header>
-      <div class="brand">
-        <h1>OTT Weekly Watchlist</h1>
-        <p>Track the latest movies &amp; web series across streaming platforms</p>
-      </div>
-      <button class="btn btn-primary" onclick="openModal()">+ Add Title</button>
-    </header>
-
-    <div class="stats-bar">
-      <div class="stat-card">
-        <div class="stat-label">Showing Titles</div>
-        <div class="stat-value" id="stat-total">0</div>
-      </div>
-      <div class="stat-card">
-        <div class="stat-label">In Watchlist</div>
-        <div class="stat-value" id="stat-watchlist" style="color: var(--amber);">0</div>
-      </div>
-      <div class="stat-card">
-        <div class="stat-label">Watched</div>
-        <div class="stat-value" id="stat-watched" style="color: var(--green);">0</div>
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a href="#" class="logo">
+        <span class="logo-badge">OTT</span>
+        <span class="logo-text">Weekly Watchlist</span>
+      </a>
+      <div class="nav-actions">
+        <button class="btn btn-gold" onclick="openModal()">+ Add Title</button>
       </div>
     </div>
+  </nav>
+
+  <div class="container">
+    <section class="hero">
+      <div>
+        <div class="hero-tag">Weekly Streaming Guide • Dec 28, 2026 – Jan 3, 2027</div>
+        <h1>What to Watch on OTT This Week</h1>
+        <p>Browse the latest movies &amp; web series across Netflix, Prime Video, JioHotstar, SonyLIV, and ZEE5. Click <strong>Watch Now</strong> to jump straight to the title.</p>
+      </div>
+      <div class="hero-stats">
+        <div class="h-stat">
+          <div class="h-stat-val" id="stat-total">0</div>
+          <div class="h-stat-lbl">Showing</div>
+        </div>
+        <div class="h-stat">
+          <div class="h-stat-val" id="stat-watchlist">0</div>
+          <div class="h-stat-lbl">Watchlist</div>
+        </div>
+        <div class="h-stat">
+          <div class="h-stat-val" id="stat-watched" style="color: var(--green);">0</div>
+          <div class="h-stat-lbl">Watched</div>
+        </div>
+      </div>
+    </section>
 
     <div class="controls">
       <div class="week-tabs">
@@ -393,6 +531,11 @@
       </div>
     </div>
 
+    <div class="section-header">
+      <div class="section-bar"></div>
+      <h2 id="section-title">This Week's Releases</h2>
+    </div>
+
     <div class="grid" id="grid"></div>
   </div>
 
@@ -428,8 +571,8 @@
           <input type="text" id="newGenre" placeholder="e.g. Sci-Fi Thriller • English" />
         </div>
         <div class="form-group">
-          <label>Release Date</label>
-          <input type="text" id="newDate" placeholder="e.g. Jan 2, 2027" />
+          <label>Direct Watch URL (optional)</label>
+          <input type="url" id="newUrl" placeholder="https://..." />
         </div>
         <div class="form-group">
           <label>Synopsis</label>
@@ -437,7 +580,7 @@
         </div>
         <div class="modal-actions">
           <button type="button" class="btn" onclick="closeModal()">Cancel</button>
-          <button type="submit" class="btn btn-primary">Add to List</button>
+          <button type="submit" class="btn btn-gold">Add to List</button>
         </div>
       </form>
     </div>
@@ -445,169 +588,22 @@
 
   <script>
     const defaultTitles = [
-      // This Week: Dec 28, 2026 – Jan 3, 2027
-      {
-        id: "dolphins-2026",
-        title: "Dolphins: My Close Encounters",
-        type: "Movie",
-        platform: "Netflix",
-        week: "this-week",
-        date: "Dec 28, 2026",
-        genre: "Documentary • English",
-        desc: "Swiss marine biologist Angela Ziltener shares 15+ years of underwater footage studying wild dolphins in Egypt's Red Sea."
-      },
-      {
-        id: "idaho-2026",
-        title: "One Night in Idaho: Catching a Killer",
-        type: "Web Series",
-        platform: "Prime Video",
-        week: "this-week",
-        date: "Dec 28, 2026",
-        genre: "True Crime Docuseries • English",
-        desc: "Three-episode true-crime docuseries directed by Matthew Galkin examining the investigation and aftermath."
-      },
-      {
-        id: "making-magic-2026",
-        title: "Making Magic: Behind the Scenes of Harry Potter",
-        type: "Web Series",
-        platform: "JioHotstar",
-        week: "this-week",
-        date: "Dec 29, 2026",
-        genre: "Documentary • English",
-        desc: "8-episode behind-the-scenes look at the making of the new Harry Potter television adaptation."
-      },
-      {
-        id: "thth-germany-s3",
-        title: "Too Hot To Handle: Germany (Season 3)",
-        type: "Web Series",
-        platform: "Netflix",
-        week: "this-week",
-        date: "Dec 30, 2026",
-        genre: "Reality • German",
-        desc: "A new group of singles arrives at a tropical retreat where every flirtation shrinks the shared prize fund."
-      },
-      {
-        id: "mayan-ch1",
-        title: "Mayan: Chapter 1 – Beyond the Shadows",
-        type: "Movie",
-        platform: "JioHotstar",
-        week: "this-week",
-        date: "Jan 1, 2027",
-        genre: "Supernatural Horror Thriller • Malayalam",
-        desc: "Starring Jayasurya and Nyla Usha, a supernatural mystery thriller exploring dark secrets beyond the shadows."
-      },
-      {
-        id: "old-dog-s2",
-        title: "Old Dog, New Tricks (Season 2)",
-        type: "Web Series",
-        platform: "Netflix",
-        week: "this-week",
-        date: "Jan 1, 2027",
-        genre: "Comedy Drama • English",
-        desc: "The returning comedy series brings fresh mishaps and generational clashes into the New Year."
-      },
-      {
-        id: "the-twin-2027",
-        title: "The Twin",
-        type: "Movie",
-        platform: "Prime Video",
-        week: "this-week",
-        date: "Jan 1, 2027",
-        genre: "Psychological Thriller • English",
-        desc: "A gripping New Year's Day thriller premiering on Prime Video."
-      },
-
-      // Last Week: Dec 21 – Dec 27, 2026
-      {
-        id: "cliff-booth-2026",
-        title: "The Further Mis-Adventures of Cliff Booth",
-        type: "Movie",
-        platform: "Netflix",
-        week: "last-week",
-        date: "Dec 23, 2026",
-        genre: "Action, Crime Thriller • English",
-        desc: "Brad Pitt returns as Cliff Booth in this film directed by David Fincher and written by Quentin Tarantino."
-      },
-      {
-        id: "adhure-hum-2026",
-        title: "Adhure Hum Adhure Tum",
-        type: "Movie",
-        platform: "Netflix",
-        week: "last-week",
-        date: "Dec 24, 2026",
-        genre: "Romantic Comedy • Hindi",
-        desc: "Imran Khan and Bhumi Pednekar star in Danish Aslam's rom-com about a former cricket star trying to rebuild his life."
-      },
-      {
-        id: "emily-s6",
-        title: "Emily in Paris (Season 6)",
-        type: "Web Series",
-        platform: "Netflix",
-        week: "last-week",
-        date: "Dec 24, 2026",
-        genre: "Romantic Comedy • English",
-        desc: "The sixth and final season travels from Paris to Greece and Monaco as Emily's storylines reach their conclusion."
-      },
-      {
-        id: "hp-series-2026",
-        title: "Harry Potter and the Philosopher's Stone",
-        type: "Web Series",
-        platform: "JioHotstar",
-        week: "last-week",
-        date: "Dec 25, 2026",
-        genre: "Fantasy, Adventure • English",
-        desc: "HBO's 8-episode television adaptation starring Dominic McLaughlin, Arabella Stanton, and Alastair Stout."
-      },
-      {
-        id: "haiwaan-2026",
-        title: "Haiwaan",
-        type: "Movie",
-        platform: "SonyLIV",
-        week: "last-week",
-        date: "Dec 25, 2026",
-        genre: "Action Thriller • Hindi",
-        desc: "Akshay Kumar and Saif Ali Khan reunite in this Hindi thriller remake of the Malayalam hit Oppam."
-      },
-      {
-        id: "aakasamlo-2026",
-        title: "Aakasamlo Oka Tara",
-        type: "Movie",
-        platform: "Netflix",
-        week: "last-week",
-        date: "Dec 25, 2026",
-        genre: "Romantic Drama • Telugu",
-        desc: "Directed by Pavan Sadineni, starring Dulquer Salmaan and Satvika Veeravalli."
-      },
-      {
-        id: "vrushakarma-2026",
-        title: "Vrushakarma",
-        type: "Movie",
-        platform: "ZEE5",
-        week: "last-week",
-        date: "Dec 25, 2026",
-        genre: "Mythological Thriller • Telugu",
-        desc: "Naga Chaitanya stars in this supernatural fantasy adventure."
-      },
-      {
-        id: "mission-cross-2",
-        title: "Mission: Cross 2",
-        type: "Movie",
-        platform: "Netflix",
-        week: "last-week",
-        date: "Dec 25, 2026",
-        genre: "Action Comedy • Korean",
-        desc: "Hwang Jung-min and Yum Jung-ah return as a married couple racing to recover a stolen national treasure."
-      },
-      {
-        id: "are-murders-s2",
-        title: "The Åre Murders (Season 2)",
-        type: "Web Series",
-        platform: "Netflix",
-        week: "last-week",
-        date: "Dec 27, 2026",
-        genre: "Crime Thriller • Swedish",
-        desc: "Detectives Hanna Ahlander and Daniel Lindskog investigate two new deaths in snowbound Åre."
-      }
+      { id: "dolphins-2026", title: "Dolphins: My Close Encounters", type: "Movie", platform: "Netflix", week: "this-week", date: "Dec 28, 2026", rating: "7.8", genre: "Documentary • English", desc: "Swiss marine biologist Angela Ziltener shares 15+ years of underwater footage studying wild dolphins in Egypt's Red Sea." },
+      { id: "idaho-2026", title: "One Night in Idaho: Catching a Killer", type: "Web Series", platform: "Prime Video", week: "this-week", date: "Dec 28, 2026", rating: "7.6", genre: "True Crime Docuseries • English", desc: "Three-episode true-crime docuseries directed by Matthew Galkin examining the investigation and aftermath." },
+      { id: "making-magic-2026", title: "Making Magic: Behind the Scenes of Harry Potter", type: "Web Series", platform: "JioHotstar", week: "this-week", date: "Dec 29, 2026", rating: "8.1", genre: "Documentary • English", desc: "8-episode behind-the-scenes look at the making of the new Harry Potter television adaptation." },
+      { id: "thth-germany-s3", title: "Too Hot To Handle: Germany (Season 3)", type: "Web Series", platform: "Netflix", week: "this-week", date: "Dec 30, 2026", rating: "6.4", genre: "Reality • German", desc: "A new group of singles arrives at a tropical retreat where every flirtation shrinks the shared prize fund." },
+      { id: "mayan-ch1", title: "Mayan: Chapter 1 – Beyond the Shadows", type: "Movie", platform: "JioHotstar", week: "this-week", date: "Jan 1, 2027", rating: "7.5", genre: "Supernatural Horror Thriller • Malayalam", desc: "Starring Jayasurya and Nyla Usha, a supernatural mystery thriller exploring dark secrets beyond the shadows." },
+      { id: "old-dog-s2", title: "Old Dog, New Tricks (Season 2)", type: "Web Series", platform: "Netflix", week: "this-week", date: "Jan 1, 2027", rating: "7.2", genre: "Comedy Drama • English", desc: "The returning comedy series brings fresh mishaps and generational clashes into the New Year." },
+      { id: "the-twin-2027", title: "The Twin", type: "Movie", platform: "Prime Video", week: "this-week", date: "Jan 1, 2027", rating: "7.0", genre: "Psychological Thriller • English", desc: "A gripping New Year's Day thriller premiering on Prime Video." },
+      { id: "cliff-booth-2026", title: "The Further Mis-Adventures of Cliff Booth", type: "Movie", platform: "Netflix", week: "last-week", date: "Dec 23, 2026", rating: "8.4", genre: "Action, Crime Thriller • English", desc: "Brad Pitt returns as Cliff Booth in this film directed by David Fincher and written by Quentin Tarantino." },
+      { id: "adhure-hum-2026", title: "Adhure Hum Adhure Tum", type: "Movie", platform: "Netflix", week: "last-week", date: "Dec 24, 2026", rating: "7.1", genre: "Romantic Comedy • Hindi", desc: "Imran Khan and Bhumi Pednekar star in Danish Aslam's rom-com about a former cricket star trying to rebuild his life." },
+      { id: "emily-s6", title: "Emily in Paris (Season 6)", type: "Web Series", platform: "Netflix", week: "last-week", date: "Dec 24, 2026", rating: "7.0", genre: "Romantic Comedy • English", desc: "The sixth and final season travels from Paris to Greece and Monaco as Emily's storylines reach their conclusion." },
+      { id: "hp-series-2026", title: "Harry Potter and the Philosopher's Stone", type: "Web Series", platform: "JioHotstar", week: "last-week", date: "Dec 25, 2026", rating: "8.5", genre: "Fantasy, Adventure • English", desc: "HBO's 8-episode television adaptation starring Dominic McLaughlin, Arabella Stanton, and Alastair Stout." },
+      { id: "haiwaan-2026", title: "Haiwaan", type: "Movie", platform: "SonyLIV", week: "last-week", date: "Dec 25, 2026", rating: "7.4", genre: "Action Thriller • Hindi", desc: "Akshay Kumar and Saif Ali Khan reunite in this Hindi thriller remake of the Malayalam hit Oppam." },
+      { id: "aakasamlo-2026", title: "Aakasamlo Oka Tara", type: "Movie", platform: "Netflix", week: "last-week", date: "Dec 25, 2026", rating: "7.7", genre: "Romantic Drama • Telugu", desc: "Directed by Pavan Sadineni, starring Dulquer Salmaan and Satvika Veeravalli." },
+      { id: "vrushakarma-2026", title: "Vrushakarma", type: "Movie", platform: "ZEE5", week: "last-week", date: "Dec 25, 2026", rating: "7.3", genre: "Mythological Thriller • Telugu", desc: "Naga Chaitanya stars in this supernatural fantasy adventure." },
+      { id: "mission-cross-2", title: "Mission: Cross 2", type: "Movie", platform: "Netflix", week: "last-week", date: "Dec 25, 2026", rating: "7.6", genre: "Action Comedy • Korean", desc: "Hwang Jung-min and Yum Jung-ah return as a married couple racing to recover a stolen national treasure." },
+      { id: "are-murders-s2", title: "The Åre Murders (Season 2)", type: "Web Series", platform: "Netflix", week: "last-week", date: "Dec 27, 2026", rating: "7.9", genre: "Crime Thriller • Swedish", desc: "Detectives Hanna Ahlander and Daniel Lindskog investigate two new deaths in snowbound Åre." }
     ];
 
     let currentWeek = "this-week";
@@ -621,10 +617,34 @@
       localStorage.setItem("ott_watched", JSON.stringify([...watched]));
     }
 
+    function getDirectWatchUrl(item) {
+      if (item.url) return item.url;
+      const q = encodeURIComponent(item.title);
+      switch (item.platform) {
+        case "Netflix": return `https://www.netflix.com/search?q=${q}`;
+        case "Prime Video": return `https://www.primevideo.com/search/ref=atv_nb_sr?phrase=${q}`;
+        case "JioHotstar": return `https://www.hotstar.com/in/explore?search_query=${q}`;
+        case "SonyLIV": return `https://www.sonyliv.com/search/${q}`;
+        case "ZEE5": return `https://www.zee5.com/search?q=${q}`;
+        default: return `https://www.google.com/search?q=${q}+watch+online`;
+      }
+    }
+
+    function getImdbUrl(title) {
+      return `https://www.imdb.com/find/?q=${encodeURIComponent(title)}`;
+    }
+
     function setWeek(week, btn) {
       currentWeek = week;
       document.querySelectorAll(".tab").forEach(t => t.classList.remove("active"));
       btn.classList.add("active");
+      const titles = {
+        "this-week": "This Week's Releases",
+        "last-week": "Last Week's Releases",
+        "watchlist": "My Watchlist",
+        "all": "All Releases"
+      };
+      document.getElementById("section-title").textContent = titles[week] || "Releases";
       render();
     }
 
@@ -648,7 +668,7 @@
       if (platform === "JioHotstar") return "plat-JioHotstar";
       if (platform === "SonyLIV") return "plat-SonyLIV";
       if (platform === "ZEE5") return "plat-ZEE5";
-      return "plat-Other";
+      return "";
     }
 
     function render() {
@@ -685,37 +705,41 @@
       grid.innerHTML = filtered.map(item => {
         const isSaved = watchlist.has(item.id);
         const isDone = watched.has(item.id);
+        const watchUrl = getDirectWatchUrl(item);
+        const imdbUrl = getImdbUrl(item.title);
         return `
           <div class="card ${isDone ? "watched" : ""}">
-            <div>
-              <div class="card-top">
-                <div class="badges">
-                  <span class="badge ${getPlatformClass(item.platform)}">${item.platform}</span>
-                  <span class="badge type-badge">${item.type}</span>
-                </div>
-                <span class="date-tag">${item.date}</span>
+            <div class="poster ${getPlatformClass(item.platform)}">
+              <div class="poster-top">
+                <span class="plat-pill">${item.platform} • ${item.type}</span>
+                <span class="rating-pill">★ ${item.rating || "7.5"}</span>
               </div>
-              <h3>${item.title}</h3>
-              <div class="meta">${item.genre}</div>
+              <div class="poster-title">${item.title}</div>
+            </div>
+            <div class="card-body">
+              <div class="meta-line">${item.date} • ${item.genre}</div>
               <p class="desc">${item.desc}</p>
             </div>
-            <div class="card-actions">
-              <button class="action-btn ${isSaved ? "saved" : ""}" onclick="toggleWatchlist('${item.id}')">
-                ${isSaved ? "★ In Watchlist" : "☆ Watchlist"}
-              </button>
-              <button class="action-btn ${isDone ? "done" : ""}" onclick="toggleWatched('${item.id}')">
-                ${isDone ? "✓ Watched" : "Mark Watched"}
-              </button>
+            <div class="card-footer">
+              <div class="watch-row">
+                <a class="watch-btn" href="${watchUrl}" target="_blank" rel="noopener noreferrer">▶ Watch Now</a>
+                <a class="imdb-btn" href="${imdbUrl}" target="_blank" rel="noopener noreferrer">IMDb</a>
+              </div>
+              <div class="action-row">
+                <button class="action-btn ${isSaved ? "saved" : ""}" onclick="toggleWatchlist('${item.id}')">
+                  ${isSaved ? "★ In Watchlist" : "+ Watchlist"}
+                </button>
+                <button class="action-btn ${isDone ? "done" : ""}" onclick="toggleWatched('${item.id}')">
+                  ${isDone ? "✓ Watched" : "Mark Watched"}
+                </button>
+              </div>
             </div>
           </div>
         `;
       }).join("");
     }
 
-    function openModal() {
-      document.getElementById("modalBackdrop").classList.add("open");
-    }
-
+    function openModal() { document.getElementById("modalBackdrop").classList.add("open"); }
     function closeModal() {
       document.getElementById("modalBackdrop").classList.remove("open");
       document.getElementById("addForm").reset();
@@ -731,8 +755,10 @@
         type: document.getElementById("newType").value,
         platform: document.getElementById("newPlatform").value,
         week: "this-week",
-        date: document.getElementById("newDate").value.trim() || "This Week",
+        date: "This Week",
+        rating: "8.0",
         genre: document.getElementById("newGenre").value.trim() || "Custom Pick",
+        url: document.getElementById("newUrl").value.trim(),
         desc: document.getElementById("newDesc").value.trim() || "Added to your weekly OTT tracker."
       };
       customTitles.unshift(newItem);
